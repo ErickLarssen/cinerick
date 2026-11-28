@@ -1,0 +1,168 @@
+{
+  "slug": "anti-herois",
+  "legacyFile": "anti-herois.html",
+  "order": 8,
+  "name": "Anti-heróis",
+  "headline": "Top 11: anti-heróis",
+  "group": "Personagens",
+  "kind": "personagem",
+  "cover": "anti-herois1.jpg",
+  "introImage": "anti-herois-capa.jpg",
+  "intro": "Eles não usam capas impecáveis, nem seguem regras, mas são os que mais me fazem pensar. Bem-vindo(a) ao território dos anti-heróis: personagens quebrados, humanos, intensos. Aqui você encontrará aqueles que caminham entre luz e trevas, que erram, mas também salvam. São histórias de redenção, conflitos internos e decisões difíceis. Não espere perfeição. Espere intensidade. Se você curte personagens complexos e cheios de camadas, essa parte é toda sua.",
+  "items": [
+    {
+      "rank": 1,
+      "slug": "motoqueiro-fantasma",
+      "title": "Motoqueiro Fantasma",
+      "image": "motoqueiro-fantasma.jpg",
+      "tags": [
+        "Johnny Blaze",
+        "Espírito da Vingança",
+        "Poderes infernais"
+      ],
+      "badge": "🔥 Corrente Infernal",
+      "text": "Johnny Blaze não é apenas um anti-herói, ele é uma maldição sobre rodas. O Motoqueiro Fantasma é pura fúria em chamas, um espírito de vingança que cavalga com uma corrente incandescente nas mãos e justiça ardente nos olhos. O que mais me fascina nele é a dualidade: o homem que vendeu sua alma por amor, e a entidade que pune sem hesitação. Ele carrega a dor de decisões impossíveis, mas se transforma em uma força sobrenatural que até os demônios temem. Seu visual é icônico, sua presença é infernal e seu poder... incontrolável. Não importa o quão escura seja a estrada, quando o ronco da moto ecoa na noite, você sabe que o Motoqueiro Fantasma está vindo, e ninguém escapa do seu julgamento flamejante.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Ghost_Rider_(Marvel_Comics)"
+    },
+    {
+      "rank": 2,
+      "slug": "magneto",
+      "title": "Magneto",
+      "image": "magneto.jpg",
+      "tags": [
+        "Erik Lehnsherr",
+        "Gênio mutante",
+        "Controle magnético"
+      ],
+      "badge": "Mutante Ômega",
+      "text": "Magneto é o retrato da dor transformada em poder. Um sobrevivente marcado pela crueldade humana, ele canaliza sua tragédia pessoal em uma força magnética inigualável, capaz de mover cidades, rasgar aço e dobrar armas como papel. Mas o que mais impressiona em Erik Lehnsherr não é apenas seu domínio físico sobre o metal, mas sua presença imponente, suas convicções inabaláveis e sua crença feroz na proteção de sua espécie. Ele não se vê como vilão, mas como necessário. E talvez, em um mundo injusto, ele esteja certo. Magneto é a tempestade após o sofrimento, imprevisível, colossal e impossível de ignorar.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Magneto_(Marvel_Comics)"
+    },
+    {
+      "rank": 3,
+      "slug": "venom",
+      "title": "Venom",
+      "image": "venom.jpg",
+      "tags": [
+        "Simbiote Alienígena",
+        "Eddie Brock (hospedeiro)",
+        "Anti-herói, Instinto Selvagem"
+      ],
+      "badge": "Violência Intensa",
+      "text": "Venom é selvagem, poderoso e assustadoramente implacável. A simbiose entre Eddie Brock e a criatura alienígena cria um ser que desafia qualquer limite físico. Sua força descomunal, regeneração acelerada e instinto predador fazem dele uma ameaça temida, mas também um justiceiro brutal e necessário. No fundo, há uma luta constante entre o caos e o senso de justiça, entre o monstro e o homem. É essa dualidade que torna Venom tão fascinante: ele não busca aprovação, mas impõe respeito com cada rugido e cada escolha sombria.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Venom_(Marvel_Comics)"
+    },
+    {
+      "rank": 4,
+      "slug": "dead-pool",
+      "title": "Deadpool",
+      "image": "deadpool.jpg",
+      "tags": [
+        "Anti-herói sarcástico",
+        "Fator de cura acelerado",
+        "Mercenário, Mutante, Caótico"
+      ],
+      "badge": "+18",
+      "text": "Deadpool é a combinação perfeita entre força brutal e irreverência implacável. Seu poder de regeneração quase infinito o torna praticamente indestrutível, mas é sua atitude sarcástica e seu humor negro que realmente o definem. Por trás da máscara e das piadas, carrega uma dor profunda e um passado turbulento que o impulsionam a lutar contra o mundo do seu jeito único e imprevisível. Um anti-herói que desafia regras, quebra a quarta parede e mostra que, mesmo nas situações mais sombrias, dá para ter estilo e coragem.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Deadpool"
+    },
+    {
+      "rank": 5,
+      "slug": "loki",
+      "title": "Loki",
+      "image": "loki.jpg",
+      "tags": [
+        "Deus da Trapaça",
+        "Magia & Ilusão",
+        "Anti-herói, Vilão, Irmão de Thor"
+      ],
+      "badge": "Asgardiano",
+      "text": "Loki é a personificação do caos inteligente e da magia poderosa, um mestre da manipulação que desafia até os deuses. Sua força não está apenas em seus dons sobrenaturais, mas também na sua mente afiada e na sua capacidade de virar o jogo a seu favor. Apesar da arrogância e da astúcia, existe nele uma dor profunda, fruto do desejo constante de reconhecimento e pertencimento. Um anti-herói fascinante que caminha entre a escuridão e a busca por si mesmo, sempre deixando sua marca onde passa.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Loki_(Marvel_Comics)"
+    },
+    {
+      "rank": 6,
+      "slug": "soldado-invernal",
+      "title": "Soldado Invernal",
+      "image": "soldado-invernal.jpg",
+      "tags": [
+        "James \"Bucky\" Barnes",
+        "Força Aprimorada",
+        "Anti-heroí | Vingadores"
+      ],
+      "badge": "Braço cibernético",
+      "text": "O Soldado Invernal é a força bruta e precisão letal encarnadas, um guerreiro treinado para ser implacável e eficiente em qualquer missão. Seu corpo cibernético amplifica seus poderes físicos, tornando-o quase imbatível, mas é o seu passado sombrio e as feridas ocultas que dão profundidade a sua imponência. Lutando contra os fantasmas da manipulação e do controle, ele é o anti-herói que enfrenta o mundo com frieza, mas carrega uma chama de redenção que nunca se apaga.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Bucky_(Marvel_Comics)"
+    },
+    {
+      "rank": 7,
+      "slug": "cavaleiro-da-lua",
+      "title": "Cavaleiro da Lua",
+      "image": "cavaleiro-da-lua.jpg",
+      "tags": [
+        "Marc Spector",
+        "Múltiplas personalidades",
+        "Anti-herói, Vigilante"
+      ],
+      "badge": "Khonshu",
+      "text": "O Cavaleiro da Lua é a personificação da vingança implacável, um guerreiro solitário guiado por um poder místico e uma determinação inabalável. Sua força e habilidades sobrenaturais o tornam uma presença quase fantasmagórica nas ruas, capaz de enfrentar qualquer ameaça com uma intensidade brutal. Por trás da armadura e da dureza, existe uma mente marcada por conflitos internos e uma luta constante entre luz e sombra. Ele não é apenas um combatente, é um símbolo da justiça que caminha à beira da escuridão.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Cavaleiro_da_Lua"
+    },
+    {
+      "rank": 8,
+      "slug": "adao-negro",
+      "title": "Adão Negro",
+      "image": "adao-negro.jpg",
+      "tags": [
+        "Poder dos deuses egípcios",
+        "Magia, Força, Voo, Raio",
+        "Anti-herói DC"
+      ],
+      "badge": "Shazam!",
+      "text": "Adão Negro é a personificação da força implacável e da justiça imoral. Seu poder quase divino e sua presença dominante inspiram temor e respeito, uma verdadeira força da natureza que ninguém ousa desafiar. Embora sua dureza seja evidente, há uma história marcada por dor, traição e uma busca intensa por redenção à sua maneira. Adão Negro não se importa em ser o vilão para proteger o que acredita ser certo, um anti-herói que desafia limites e quebra regras com uma determinação feroz!",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Ad%C3%A3o_Negro"
+    },
+    {
+      "rank": 9,
+      "slug": "surfista-prateado",
+      "title": "Surfista Prateado",
+      "image": "surfista-prateado.jpg",
+      "tags": [
+        "Ex-Herald de Galactus",
+        "Viaja pelo cosmos",
+        "Anti-herói cósmico"
+      ],
+      "badge": "Poder Cósmico",
+      "text": "Surfista Prateado é a essência da força cósmica em forma humana. Seu corpo prateado e seus poderes quase divinos o tornam uma presença imponente e quase invencível no universo. Apesar da sua aparência quase etérea, carrega uma dor profunda, o preço de ter renunciado à sua humanidade para proteger mundos. Essa dualidade entre seu poder imenso e sua solidão silenciosa faz dele um anti-herói complexo, que batalha não só contra ameaças externas, mas também contra seus próprios dilemas internos!",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Surfista_Prateado"
+    },
+    {
+      "rank": 10,
+      "slug": "mistica",
+      "title": "Mística",
+      "image": "mistica.jpg",
+      "tags": [
+        "Metamorfa Mutante",
+        "Espiã e Infiltradora",
+        "Anti-heroína | X-Men"
+      ],
+      "badge": "X-Gene",
+      "text": "Mística é a definição de poder e imprevisibilidade. Sua habilidade de mudar de forma a qualquer momento a torna uma força quase indestrutível (ela seria a namorada perfeita haha), sempre um passo à frente dos seus inimigos. Ela carrega uma aura de mistério e imponência que impõe respeito imediato. Por trás da fachada durona, existe uma sobrevivente marcada por escolhas difíceis e dores que moldaram sua identidade única. Mística não é só uma guerreira; ela é a personificação do controle absoluto sobre si mesma, uma anti-heroína que se recusa a ser dominada por ninguém.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/M%C3%ADstica_(Marvel_Comics)"
+    },
+    {
+      "rank": 11,
+      "slug": "justiceiro",
+      "title": "Justiceiro",
+      "image": "justiceiro.jpg",
+      "tags": [
+        "Frank Castle",
+        "Combate e Arsenal",
+        "Anti-herói | Marvel"
+      ],
+      "badge": "Implacável",
+      "text": "O Justiceiro me chama atenção por ser um anti-herói brutal, direto e completamente movido pela dor. Frank Castle não luta por glória nem por reconhecimento, mas por vingança e justiça à sua própria maneira. Gosto da intensidade do personagem, da frieza nas ações e da profundidade emocional que existe por trás de toda sua violência. Ele é sombrio, humano e absurdamente marcante.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/The_Punisher"
+    }
+  ]
+}

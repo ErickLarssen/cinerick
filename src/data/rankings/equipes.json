@@ -1,0 +1,134 @@
+{
+  "slug": "equipes",
+  "legacyFile": "equipes.html",
+  "order": 11,
+  "name": "Equipes",
+  "headline": "Top 10: equipes preferidas",
+  "group": "Personagens",
+  "kind": "personagem",
+  "cover": "crossover1.jpg",
+  "introImage": "equipes-capa.jpg",
+  "intro": "Sozinhos, eles já são incríveis, mas juntos, se tornam lendários. Nesta seção, apresento minhas 10 equipes favoritas de super-heróis: grupos que representam união, lealdade e sacrifício coletivo. Cada uma dessas formações me marcou por suas histórias, conflitos internos e batalhas épicas. Aqui, o trabalho em equipe ganha superpoderes. Se você também acredita que a verdadeira força está na união, então prepare-se para conhecer os times que mais me inspiraram!",
+  "items": [
+    {
+      "rank": 1,
+      "slug": "liga-da-justica",
+      "title": "Liga da Justiça",
+      "image": "liga-da-justica.jpg",
+      "tags": [
+        "7 membros principais",
+        "Batman, Superman, Mulher-Maravilha, Aquaman, Flash, Cyborg, Caçador de Marte"
+      ],
+      "badge": "Multiversal",
+      "text": "A Liga da Justiça é o ápice da união entre heróis lendários, Superman, Batman, Mulher-Maravilha, Flash, Aquaman, Cyborg e Caçador de Marte. O que me fascina é a força incomparável dessa equipe, cada membro com poderes extraordinários e uma determinação inabalável para proteger a Terra. Eles não são apenas poderosos; são símbolos de esperança, coragem e justiça. A combinação perfeita entre humanidade e superpoderes, onde cada herói complementa o outro, formando um time quase invencível que me inspira profundamente."
+    },
+    {
+      "rank": 2,
+      "slug": "vingadores",
+      "title": "Vingadores",
+      "image": "vingadores-ultimato.png",
+      "tags": [
+        "Proteção global",
+        "Heróis mais poderosos da Terra"
+      ],
+      "badge": "Multiverso",
+      "text": "Os Vingadores são a equipe mais emblemática da Marvel, com membros como Capitão América, Homem de Ferro, Thor, Hulk, Viúva Negra e Gavião Arqueiro. O que me inspira neles é essa união de forças e personalidades distintas, que se complementam para enfrentar ameaças globais e cósmicas. Cada herói traz habilidades únicas, do poder divino à genialidade tecnológica, formando um time quase imbatível. Eles representam o espírito de colaboração e sacrifício, mostrando que juntos podem superar qualquer desafio, por mais impossível que pareça."
+    },
+    {
+      "rank": 3,
+      "slug": "x-men",
+      "title": "X-Men",
+      "image": "x-men.jpg",
+      "tags": [
+        "Fundados por Charles Xavier",
+        "Mutantes com poderes únicos"
+      ],
+      "badge": "Nível Ômega",
+      "text": "Os X-Men são uma equipe de mutantes liderados por Professor Xavier, unindo heróis como Ciclope, Tempestade, Jean Grey, Wolverine e muitos outros. O que me fascina neles é a luta constante por aceitação e igualdade, enfrentando preconceitos enquanto usam seus poderes para proteger tanto humanos quanto mutantes. Cada membro possui habilidades únicas, de controle do clima à cura acelerada, formando uma equipe diversificada e poderosa. Eles representam a esperança e a resistência, mostrando que a força verdadeira está na união diante das adversidades."
+    },
+    {
+      "rank": 4,
+      "slug": "titas",
+      "title": "Titãs",
+      "image": "titas.jpg",
+      "tags": [
+        "Jovens com superpoderes",
+        "Robin, Mutano, Ravena, Estelar, Cyborg"
+      ],
+      "badge": "Equipe DC",
+      "text": "Os Jovens Titãs são o time vibrante e cheio de energia da nova geração de heróis, Robin (Dick Grayson), Estelar, Ravena, Mutano e Ciborgue. O que me encanta neles é a combinação de juventude, amizade e diversidade de poderes, que vai desde a força bruta até habilidades místicas. Eles enfrentam desafios que testam não só sua força, mas também seu espírito e união. Essa equipe me inspira porque mostra que, mesmo com diferenças, a força do grupo está na confiança e na vontade de proteger uns aos outros."
+    },
+    {
+      "rank": 5,
+      "slug": "quarteto-fantastico",
+      "title": "Quarteto Fantástico",
+      "image": "quarteto-fantastico.jpg",
+      "tags": [
+        "Exploradores cósmicos",
+        "Senhor Fantástico, Mulher Invisível, Tocha Humana, Coisa"
+      ],
+      "badge": "Poderes cósmicos",
+      "text": "O Quarteto Fantástico é a família pioneira dos super-heróis, (Reed Richards, Sue Storm, Johnny Storm e Ben Grimm) unidos por laços fortes e poderes incríveis. O que me inspira neles é essa mistura de ciência, coragem e companheirismo, enfrentando ameaças cósmicas com inteligência e coração. Cada um traz habilidades únicas, da elasticidade à invisibilidade, do fogo à força bruta, formando um time equilibrado e imbatível. Eles representam o poder da união e da inovação, mostrando que família é o verdadeiro superpoder."
+    },
+    {
+      "rank": 6,
+      "slug": "thunderbolts",
+      "title": "Thunderbolts",
+      "image": "thunderbolts.webp",
+      "tags": [
+        "Anti-heróis e Vilões Redimidos",
+        "Missões Sujas para o Governo"
+      ],
+      "badge": "Nível Sombrio",
+      "text": "Os Thunderbolts são uma equipe única, formada por anti-heróis e vilões que buscam redenção, com membros como Soldado Invernal, Viúva Negra, Agente Americano, a Fantasma, Guardião Vermelho e Sentinela. O que me fascina é essa constante luta interna entre o passado sombrio e a esperança de um novo caminho. Unidos por objetivos incertos, eles combinam habilidades brutais, poderes variados e inteligência estratégica. Essa mistura complexa de força e conflito torna os Thunderbolts uma equipe cheia de tensão e potencial, sempre à beira do caos ou da salvação."
+    },
+    {
+      "rank": 7,
+      "slug": "guardioes-da-galaxia",
+      "title": "Guardiões da Galáxia",
+      "image": "guardioes-da-galaxia.jpg",
+      "tags": [
+        "Equipe Intergaláctica",
+        "Peter Quill, Gamora, Drax, Mantis, Rocket, Groot"
+      ],
+      "badge": "Cosmos",
+      "text": "Os Guardiões da Galáxia são uma equipe improvável de renegados espaciais, (Star-Lord, Gamora, Drax, Rocket e Groot) que se unem para proteger o cosmos. O que me encanta neles é essa mistura de humor, força e lealdade inabalável, mesmo com suas diferenças. Cada um traz habilidades únicas, de combate feroz a inteligência estratégica, formando uma família desajustada mas poderosa. Eles representam a força da união em meio ao caos do universo, mostrando que heróis não precisam ser perfeitos, apenas autênticos e determinados."
+    },
+    {
+      "rank": 8,
+      "slug": "eternos",
+      "title": "Eternos",
+      "image": "eternos.jpg",
+      "tags": [
+        "Criação dos Celestiais",
+        "Imortais, Poderosos, Diversos"
+      ],
+      "badge": "Poder Cósmico",
+      "text": "Os Eternos são seres imortais e poderosos, criados pelos Celestiais para proteger a humanidade, Ikaris, Sersi, Thena, Makkari, Gilgamesh, e outros. O que me fascina neles é essa conexão milenar com a Terra e a responsabilidade imensa de proteger a vida contra ameaças cósmicas. Cada um possui poderes únicos, desde força sobre-humana até manipulação da energia, formando uma equipe quase divina. Eles representam a luta eterna entre o dever e a liberdade, e me inspiram pela coragem de carregar um legado que transcende o tempo e o espaço."
+    },
+    {
+      "rank": 9,
+      "slug": "iluminatis",
+      "title": "Illuminati",
+      "image": "iluminati.jpg",
+      "tags": [
+        "Mentes mais brilhantes",
+        "Homem de Ferro, Doutor Estranho, Namor, Raio Negro, Reed Richards, Professor X."
+      ],
+      "badge": "Alta Elite",
+      "text": "Os Iluminatis são o conselho secreto dos mais poderosos e inteligentes do universo Marvel, com membros como Tony Stark, Doutor Estranho, Namor, Professor Xavier, Reed Richards e Raio Negro. O que me fascina neles é a responsabilidade colossal que carregam, tomando decisões que moldam o destino da galáxia. Unidos pela inteligência e poder, eles enfrentam ameaças que vão além do alcance de qualquer herói sozinho. Essa equipe representa a combinação de mente brilhante e força incomparável, sempre lutando nas sombras para proteger o universo, mesmo que isso custe sacrifícios pessoais enormes."
+    },
+    {
+      "rank": 10,
+      "slug": "defensores",
+      "title": "Defensores",
+      "image": "defensores.jpg",
+      "tags": [
+        "Justiça nas ruas",
+        "Demolidor, Jessica Jones, Luke Cage, Punho de Ferro"
+      ],
+      "badge": "Heróis urbanos",
+      "text": "Os Defensores são uma equipe improvável, (Demolidor, Jessica Jones, Punho de Ferro e Luke Cage) que lutam por justiça à sua maneira. O que me fascina é essa essência rebelde, ninguém espera que se unam, mas quando fazem, formam uma força inquebrável. Cada um traz um poder e uma personalidade única, criando um equilíbrio entre misticismo, força e inteligência. Eles não buscam fama, apenas proteger quem não pode se defender. Essa mistura de coragem e individualidade faz dos Defensores uma equipe que me inspira por sua determinação feroz."
+    }
+  ]
+}

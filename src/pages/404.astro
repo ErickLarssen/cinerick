@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { img, getCategory, HOME } from '../lib/data';
+const cover = getCategory(HOME).cover;
+---
+<Base title="Página não encontrada | Cinerick" description="Esta página não existe no Cinerick." image={img(cover)}>
+  <section class="simples">
+    <div>
+      <p class="slide-rotulo" style="justify-content:center">Erro 404</p>
+      <h1>Essa sessão não existe</h1>
+      <p>O endereço pode ter mudado. Volte para a página inicial e escolha uma sala.</p>
+      <a class="botao" href="/">Voltar para o início</a>
+    </div>
+  </section>
+</Base>

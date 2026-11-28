@@ -1,0 +1,243 @@
+{
+  "slug": "series",
+  "legacyFile": "series.html",
+  "order": 4,
+  "name": "Séries",
+  "headline": "Universo de séries",
+  "group": "Séries e animações",
+  "kind": "obra",
+  "cover": "series.jpg",
+  "introImage": "series.jpg",
+  "intro": "Aqui é onde as séries ganham vida! Seja bem-vindo(a) ao meu universo particular de episódios viciantes, tramas de tirar o fôlego e personagens que me marcaram. Cada série aqui foi escolhida a dedo, não por status cult, mas por conexão real. Nada de elitismo, só emoção verdadeira. Se você curte uma boa maratona, já se senta no sofá, pega a pipoca e vem comigo nessas histórias que deixaram saudade!",
+  "items": [
+    {
+      "rank": 1,
+      "slug": "vikings",
+      "title": "Vikings",
+      "image": "vikings.jpg",
+      "year": 2013,
+      "duration": "6 Temporadas",
+      "genres": [
+        "História"
+      ],
+      "rating": "16+",
+      "text": "Vikings é, sem dúvida, minha série favorita, meu top 1 absoluto. Talvez eu não saiba explicar o porquê gosto tanto dessa série, mas é uma série histórica não apenas no gênero, mas na forma como retrata uma civilização lendária com tamanha força que moldou meus pensamentos e até meu estilo de vida. A série é épica em cada detalhe, com personagens intensos e marcantes, principalmente Ragnar Lothbrok, um líder que pensava à frente do seu tempo. Sua aura lendária me fascina e desperta profunda admiração em mim como espectador.",
+      "trailer": "https://www.youtube.com/watch?v=qKm0hj7iSQk"
+    },
+    {
+      "rank": 2,
+      "slug": "suits",
+      "title": "Suits",
+      "image": "suits.jpg",
+      "year": 2011,
+      "duration": "9 Temporadas",
+      "genres": [
+        "Drama"
+      ],
+      "rating": "14+",
+      "text": "Suits é muito mais que uma série sobre advogados corporativos, é uma série de vivências. Gosto de como cada caso legal revela muito mais do que leis, trazendo aprendizados e dilemas humanos. Através das batalhas jurídicas, a série fala sobre amizade, lealdade e ensinamentos valiosos da vida. A sinergia entre os dois protagonistas é incrível, Harvey e Mike, mas destaco especialmente Harvey Specter, um advogado genial que admiro pela inteligência.",
+      "trailer": "https://www.youtube.com/watch?v=B1OL4ZQf70c"
+    },
+    {
+      "rank": 3,
+      "slug": "ruptura",
+      "title": "Ruptura",
+      "image": "ruptura.jpg",
+      "year": 2022,
+      "duration": "3 Temporadas",
+      "genres": [
+        "Drama",
+        "Ficção científica"
+      ],
+      "rating": "16+",
+      "text": "Ruptura me conquistou pela ideia criativa e única de romper e separar memórias, que é o tema central da série. Esse tema me traz reflexões profundas em dilemas morais. Também gosto da estética corporativa da série, o ar constante de mistério, pelo comportamento \"robótico\" e misterioso dos chefes da Lumon e os protagonistas envolventes, cujas vidas nos prendem e nos fazem torcer a cada episódio. É uma trama com tamanha originalidade. E a primeira temporada, pra mim, é simplesmente a melhor primeira temporada que já vi em qualquer série.",
+      "trailer": "https://www.youtube.com/watch?v=EFjc_qHrnsQ"
+    },
+    {
+      "rank": 4,
+      "slug": "peaky-blinders",
+      "title": "Peaky Blinders",
+      "image": "peaky-blinders.jpg",
+      "year": 2013,
+      "duration": "6 Temporadas",
+      "genres": [
+        "Drama"
+      ],
+      "rating": "18+",
+      "text": "Peaky Blinders é uma série apoteótica. Sempre gostei de histórias sobre grandes famílias, suas hierarquias e negócios, e essa série faz isso de forma única. O que normalmente seria visto com maus olhos, como crimes e ilegalidades, aqui ganha um olhar de admiração, muito por causa do brilhante Thomas Shelby, um protagonista complexo, ambíguo e genial, vivido pelo meu ator favorito, Cillian Murphy. Gosto também de como a série trata as relações familiares com profundidade e emoção.",
+      "trailer": "https://www.youtube.com/watch?v=oVzVdvGIC7U"
+    },
+    {
+      "rank": 5,
+      "slug": "vikings-valhalla",
+      "title": "Vikings Valhalla",
+      "image": "vikings-valhalla.jpg",
+      "year": 2022,
+      "duration": "3 Temporadas",
+      "genres": [
+        "História"
+      ],
+      "rating": "16+",
+      "text": "Vikings: Valhalla me surpreendeu demais. Gosto de como a série deu continuidade à história de Vikings de forma épica, com protagonistas tão envolventes quanto os da série original. A construção dos personagens, a ambientação e os conflitos me prenderam completamente. E a segunda temporada, pra mim, é simplesmente a melhor segunda temporada que já vi em qualquer série.",
+      "trailer": "https://www.youtube.com/watch?v=nHMQBg6Zduc&t=27s"
+    },
+    {
+      "rank": 6,
+      "slug": "spider-noir",
+      "title": "Spider Noir",
+      "image": "spider-noir.jpg",
+      "year": 2026,
+      "duration": "1 Temporada",
+      "genres": [
+        "Ficção científica",
+        "Drama"
+      ],
+      "rating": "12+",
+      "text": "Spider-Noir me ganhou por trazer o Homem-Aranha pro século 20. Adoro essa estética vintage, dá uma perspectiva nova pro herói. O Ben Riley do Nicolas Cage é carismático e engraçado, mesmo com a vida complicada. Um bom Spider deve sempre atrair empatia, e não é diferente com o Noir, sinto uma enorme empatia por ele. É um aranha diferente, mas que me cativou.",
+      "trailer": "https://www.youtube.com/watch?v=MYK5WN1ORo4&t=8s"
+    },
+    {
+      "rank": 7,
+      "slug": "the-good-doctor",
+      "title": "The Good Doctor",
+      "image": "the-good-doctor.jpg",
+      "year": 2017,
+      "duration": "7 Temporadas",
+      "genres": [
+        "Drama"
+      ],
+      "rating": "12+",
+      "text": "The Good Doctor me prende por fugir do comum ao colocar um protagonista autista no centro de um drama tão intenso e humano. Isso torna tudo mais profundo, porque a série explora vivências, desafios e reflexões de forma marcante. Além disso, a atuação de Freddie Highmore é brilhante, ele transmite muita verdade ao personagem. Como cirurgião, Shaun enfrenta obstáculos enormes e muito preconceito, e isso deixa a trama cheia de camadas e interesse.",
+      "trailer": "https://www.youtube.com/watch?v=lnY9FWUTY84"
+    },
+    {
+      "rank": 8,
+      "slug": "you",
+      "title": "You",
+      "image": "you.jpg",
+      "year": 2018,
+      "duration": "5 Temporadas",
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "rating": "18+",
+      "text": "You me fascina justamente pelo sentimento único e estranho que consegue provocar. Gosto de como a série me coloca tão próximo da mente de Joe Goldberg que, mesmo sabendo da sociopatia dele e dos crimes que comete, existe aquele impulso absurdo de torcer pelo seu sucesso amoroso. A narrativa é tão centralizada nele que, de certa forma, isso talvez nos \"cegue\" e faça enxergar suas atitudes através da perspectiva distorcida do próprio protagonista. É justamente essa contradição que torna a série tão envolvente. Eu sei que não deveria torcer por Joe, mas a forma como sua mente é apresentada me faz questionar constantemente onde termina a empatia e começa a manipulação. É desconfortável, perturbadora e, ao mesmo tempo, impossível de parar de assistir.",
+      "trailer": "https://www.youtube.com/watch?v=mn0QvmEicIY"
+    },
+    {
+      "rank": 9,
+      "slug": "materia-escura",
+      "title": "Matéria Escura",
+      "image": "materia-escura.jpg",
+      "year": 2024,
+      "duration": "1 Temporada",
+      "genres": [
+        "Ficção científica"
+      ],
+      "rating": "16+",
+      "text": "Matéria Escura me fascina por mergulhar em teorias de física quântica e multiverso. Gosto das infinitas possibilidades que esses temas abrem, e de como a série consegue transformar conceitos tão complexos em uma trama envolvente, com personagens que carregam peso emocional e escolhas profundas. É ciência, emoção e mistério em perfeita harmonia.",
+      "trailer": "https://www.youtube.com/watch?v=v_D9kHy3afM&t=25s"
+    },
+    {
+      "rank": 10,
+      "slug": "round-6",
+      "title": "Round 6",
+      "image": "round-6.jpg",
+      "year": 2021,
+      "duration": "3 Temporadas",
+      "genres": [
+        "Drama"
+      ],
+      "rating": "16+",
+      "text": "Round 6 me chamou atenção pela ideia única e perturbadora dos jogos. Apesar de sangrentos e trágicos, são diferentes de tudo que já vi. Gosto do contraste entre a brutalidade das provas e a forma misteriosa, silenciosa e absurdamente organizada com que tudo acontece, em plena sociedade moderna e civilizada. É impactante, desconfortável e impossível de ignorar.",
+      "trailer": "https://www.youtube.com/watch?v=Ncra_hUVtMM"
+    },
+    {
+      "rank": 11,
+      "slug": "reacher",
+      "title": "Reacher",
+      "image": "reacher.jpg",
+      "year": 2022,
+      "duration": "3 Temporadas",
+      "genres": [
+        "Ação"
+      ],
+      "rating": "16+",
+      "text": "Reacher me agrada pelo protagonista intenso e autêntico. Gosto desse clássico anti-herói de métodos questionáveis, humor ácido e personalidade desafiadora, mas com um forte senso de justiça. Ele enfrenta o sistema, protege os fracos e age quando ninguém mais tem coragem. É um verdadeiro farol de justiça em um mundo muitas vezes corrompido.",
+      "trailer": "https://www.youtube.com/watch?v=BPeKW29kJT8"
+    },
+    {
+      "rank": 12,
+      "slug": "casa-de-davi",
+      "title": "Casa de Davi",
+      "image": "casa-de-davi.jpg",
+      "year": 2025,
+      "duration": "2 Temporadas",
+      "genres": [
+        "História"
+      ],
+      "rating": "12+",
+      "text": "Casa de Davi é especial pra mim. Além de retratar uma das histórias mais famosas e inspiradoras da Bíblia, ela me conecta com minha fé e devoção a Deus. A jornada de Davi, repleta de desafios, escolhas e propósito, me emociona e fortalece. Gosto de como a série revela a construção messiânica do cristianismo, com profundidade espiritual e significado eterno.",
+      "trailer": "https://www.youtube.com/watch?v=GrGfIHBIVL4"
+    },
+    {
+      "rank": 13,
+      "slug": "the-boys",
+      "title": "The Boys",
+      "image": "the-boys.jpg",
+      "year": 2019,
+      "duration": "5 Temporadas",
+      "genres": [
+        "Drama",
+        "Ficção científica"
+      ],
+      "rating": "18+",
+      "text": "The Boys me prende pelo seu tom satírico e ousado. Gosto de como a série debate temas sociais atuais de forma ácida e provoca reflexões: e se super-heróis existissem de verdade, com toda a humanidade falha que carregamos? Será que seriam realmente bons? Apesar de curtir essa abordagem corajosa e crítica, confesso que o gore exagerado às vezes me incomoda, mas ainda assim, é uma série marcante.",
+      "trailer": "https://www.youtube.com/watch?v=I0RC15nmjpU"
+    },
+    {
+      "rank": 14,
+      "slug": "westworld",
+      "title": "Westworld",
+      "image": "westworld.jpg",
+      "year": 2016,
+      "duration": "4 Temporadas",
+      "genres": [
+        "Ficção científica"
+      ],
+      "rating": "16+",
+      "text": "Westworld é uma das séries mais instigantes que já vi. Gosto da complexidade atemporal que ela exala, é preciso atenção total para não se perder nos detalhes. Sou fascinado por obras distópicas e pelos dilemas morais que ela propõe, misturando tecnologia, consciência e identidade de forma brilhante. É profunda, provocadora e visualmente impactante.",
+      "trailer": "https://www.youtube.com/watch?v=jBfOlQrko0c"
+    },
+    {
+      "rank": 15,
+      "slug": "lupin",
+      "title": "Lupin",
+      "image": "lupin.jpg",
+      "year": 2021,
+      "duration": "4 Temporadas",
+      "genres": [
+        "Ação"
+      ],
+      "rating": "16+",
+      "text": "Lupin me conquistou logo no início. Adoro como a série traz um mistério francês único, elegante e cheio de charme. A inteligência do protagonista e os planos inspirados em Arsène Lupin me prendem a cada episódio. É uma trama envolvente, criativa e estilosa, que me faz torcer e admirar ao mesmo tempo.",
+      "trailer": "https://www.youtube.com/watch?v=FoiQ-Xr8NDI"
+    },
+    {
+      "rank": 16,
+      "slug": "lost",
+      "title": "Lost",
+      "image": "lost.jpg",
+      "year": 2004,
+      "duration": "6 Temporadas",
+      "genres": [
+        "Drama",
+        "Ficção científica"
+      ],
+      "rating": "16+",
+      "text": "Lost me marcou profundamente. Foi a primeira série que assisti na vida, ainda adolescente. A trama cheia de mistério, os personagens complexos e os flashbacks bem construídos me prenderam do início ao fim. Gosto de como a série mistura drama, filosofia e sobrevivência. Cada episódio me fazia pensar e sentir. É única, por isso está no meu top!",
+      "trailer": "https://www.youtube.com/watch?v=oOCaBPbm7KE"
+    }
+  ]
+}

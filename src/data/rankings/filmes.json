@@ -1,0 +1,744 @@
+{
+  "slug": "filmes",
+  "legacyFile": "index.html",
+  "order": 0,
+  "name": "Top 50 filmes",
+  "headline": "Cinefilia em 50 atos",
+  "group": "Filmes",
+  "kind": "obra",
+  "cover": "cine.jpg",
+  "introImage": "cine.jpg",
+  "intro": "Olá, sou Erick. Seja bem-vindo(a) ao Cinerick, o meu santuário cinematográfico! Aqui, cada filme diz um pouco sobre mim, filmes que me trouxeram risos, lágrimas e reflexões. Mas atenção, aqui só tem filmes blockbusters de um simples rapaz, se você é metido(a) a crítico(a) de cinema e gosta de filmes cults, aqui não é o lugar. Enfim, deslize para descobrir quais filmes fizeram parte da minha vida, que tocaram meu coração e moldaram minha visão.",
+  "items": [
+    {
+      "rank": 1,
+      "slug": "o-preco-do-amanha",
+      "title": "O Preço do Amanhã",
+      "image": "o-preco-do-amanha.jpg",
+      "year": 2011,
+      "duration": "1h 49 min",
+      "genres": [
+        "Ficção científica",
+        "Ação"
+      ],
+      "rating": "12+",
+      "text": "O meu favorito! Adoro como ele mistura inteligência e profundidade em uma trama distópica ÚNICA. Além dos ensinamentos sobre o valor do tempo, a dinâmica \"Bonnie e Clyde\" do casal protagonista deixa tudo ainda mais fascinante!",
+      "trailer": "https://www.youtube.com/watch?v=yIiXRp_vTek&t=3s"
+    },
+    {
+      "rank": 2,
+      "slug": "no-coracao-do-mar",
+      "title": "No Coração do Mar",
+      "image": "no-coracao-do-mar.jpg",
+      "year": 2015,
+      "duration": "2h 2 min",
+      "genres": [
+        "Drama"
+      ],
+      "rating": "14+",
+      "text": "É um filme que me transmite uma sensação única e inexplicável. Com Cillian Murphy e Chris Hemsworth, dois dos meus atores favoritos, a história épica e visceral é ainda mais especial, pois é baseada no evento real que inspirou meu livro favorito, 'Moby Dick'.",
+      "trailer": "https://www.youtube.com/watch?v=e_hkGFysxE4"
+    },
+    {
+      "rank": 3,
+      "slug": "os-agentes-do-destino",
+      "title": "Os Agentes do Destino",
+      "image": "os-agentes-do-destino.jpg",
+      "year": 2011,
+      "duration": "1h 46 min",
+      "genres": [
+        "Ficção científica",
+        "Romance"
+      ],
+      "rating": "12+",
+      "text": "É um filme distópico que adoro por ser super reflexivo e inteligente. Baseado no livro \"Adjustment Team,\" de Philip K. Dick, um grande metafísico, ele aborda temas que me fascinam. A trama envolvente combina ação e profundidade filosófica de forma incrível.",
+      "trailer": "https://www.youtube.com/watch?v=fPHZDVABCLo"
+    },
+    {
+      "rank": 4,
+      "slug": "vingadores-ultimato",
+      "title": "Vingadores: Ultimato",
+      "image": "vingadores-ultimato.png",
+      "year": 2019,
+      "duration": "3h 1 min",
+      "genres": [
+        "Aventura"
+      ],
+      "rating": "12+",
+      "text": "É um filme que me fascina profundamente. Desde criança, sou apaixonado por filmes de heróis, que me transportam para um mundo fictício cheio de fantasia e emoções intensas. O enredo é incrível, o melhor dos blockbusters. É um verdadeiro alimento para minha dopamina!",
+      "trailer": "https://www.youtube.com/watch?v=PgrmbRID0eY"
+    },
+    {
+      "rank": 5,
+      "slug": "piratas-do-caribe-franquia",
+      "title": "Piratas do Caribe (franquia)",
+      "image": "piratas-do-caribe.jpg",
+      "year": 2003,
+      "duration": "2h 23 min",
+      "genres": [
+        "Aventura"
+      ],
+      "rating": "14+",
+      "text": "É, para mim, o protótipo ideal do gênero de filmes de aventura. A franquia mistura mares, mitos, navegação e fantasia de forma perfeita, com histórias fascinantes. Cada filme me envolve completamente, levando-me a um mundo cheio de emoção e histórias épicas que adoro explorar.",
+      "trailer": "https://www.youtube.com/watch?v=DGnatLS9Ohw"
+    },
+    {
+      "rank": 6,
+      "slug": "homem-aranha-sem-volta-para-casa",
+      "title": "Homem-Aranha: Sem Volta para Casa",
+      "image": "homem-aranha.jpg",
+      "year": 2021,
+      "duration": "2h 28 min",
+      "genres": [
+        "Ficção científica",
+        "Aventura"
+      ],
+      "rating": "12+",
+      "text": "É um filme que mexeu comigo de várias formas. Sempre gostei de filmes de heróis desde criança, mas o saudosismo aqui é o ponto alto. Reunir personagens icônicos do passado, especialmente o Spider do Tobey Maguire, meu miranha favorito, foi emocionante!",
+      "trailer": "https://www.youtube.com/watch?v=bHzGeci_8wc"
+    },
+    {
+      "rank": 7,
+      "slug": "pecadores",
+      "title": "Pecadores",
+      "image": "pecadores.jpg",
+      "year": 2025,
+      "duration": "2h 17 min",
+      "genres": [
+        "Terror",
+        "Aventura"
+      ],
+      "rating": "16+",
+      "text": "\"Pecadores\", de Ryan Coogler, me marcou profundamente. É raro encontrar um filme que una com tanta maestria terror, ação, questões raciais, música americana e a complexa história dos EUA. Cada elemento, por mais distinto que pareça, dialoga entre si e me entrega uma sensação única, como se eu estivesse presenciando uma verdadeira obra-prima cinematográfica.",
+      "trailer": "https://www.youtube.com/watch?v=e9kwQahD8YY"
+    },
+    {
+      "rank": 8,
+      "slug": "truque-de-mestre-franquia",
+      "title": "Truque de Mestre (franquia)",
+      "image": "truque-de-mestre.jpg",
+      "year": 2013,
+      "duration": "1h 55 min",
+      "genres": [
+        "Thriller",
+        "Aventura"
+      ],
+      "rating": "12+",
+      "text": "São filmes que alimentam muito minha dopamina, pois combinam perfeitamente temas e gêneros que amo: aventura, ação e o fascinante mundo dos mágicos e ilusionistas. Cada trama é envolvente, cheia de reviravoltas e truques incríveis que me deixam impressionado a cada cena.",
+      "trailer": "https://www.youtube.com/watch?v=iRKur9czUOo"
+    },
+    {
+      "rank": 9,
+      "slug": "coracoes-de-ferro",
+      "title": "Corações de Ferro",
+      "image": "coracoes-de-ferro.jpg",
+      "year": 2014,
+      "duration": "2h 14 min",
+      "genres": [
+        "Drama"
+      ],
+      "rating": "16+",
+      "text": "É um filme que me impacta profundamente. Ele retrata com intensidade um dos momentos históricos que mais estudei, trazendo uma visão crua e emocionante da guerra. Com grandes atores e atuações impecáveis, é um filme que me prende do início ao fim.",
+      "trailer": "https://www.youtube.com/watch?v=OoKSKzqpPy4"
+    },
+    {
+      "rank": 10,
+      "slug": "guerra-mundial-z",
+      "title": "Guerra Mundial Z",
+      "image": "guerra-mundial-z.jpg",
+      "year": 2013,
+      "duration": "1h 56 min",
+      "genres": [
+        "Terror",
+        "Ação"
+      ],
+      "rating": "14+",
+      "text": "\"Guerra Mundial Z\" é, para mim, o melhor filme do gênero zumbi. Com uma aventura paralisante e viciante, ele prende do início ao fim. Curiosamente, demorei para assistir porque achava que era um filme espacial hahaha, mas fui surpreendido por uma história incrível e repleta de ação, tensão e momentos marcantes.",
+      "trailer": "https://www.youtube.com/watch?v=pGRvZfRY0_M"
+    },
+    {
+      "rank": 11,
+      "slug": "x-men-dias-de-um-futuro-esquecido",
+      "title": "X-Men: Dias de um Futuro Esquecido",
+      "image": "x-men.jpg",
+      "year": 2014,
+      "duration": "2h 12 min",
+      "genres": [
+        "Ficção científica",
+        "Ação"
+      ],
+      "rating": "12+",
+      "text": "É um dos meus filmes favoritos de super-heróis, um gênero que sempre me fascinou e me conecta com minha infância. Com um dos melhores roteiros da franquia, o filme combina ação intensa e saudosismo, criando uma experiência épica e inesquecível.",
+      "trailer": "https://www.youtube.com/watch?v=7uK4Cs8x1ms"
+    },
+    {
+      "rank": 12,
+      "slug": "creed-franquia",
+      "title": "Creed (franquia)",
+      "image": "creed.webp",
+      "year": 2015,
+      "duration": "2h 13 min",
+      "genres": [
+        "Drama"
+      ],
+      "rating": "12+",
+      "text": "A franquia \"Creed\" é uma das minhas favoritas, pois continua uma lendária saga do passado, sobre um esporte que tanto admiro. Além disso, retrata o pugilismo moderno com sensatez, mostrando a trajetória de um astro do boxe, esporte que amo, desde o início até o auge, com seus dilemas, vitórias e derrotas. É emocionante e inspirador!",
+      "trailer": "https://www.youtube.com/watch?v=Uv554B7YHk4"
+    },
+    {
+      "rank": 13,
+      "slug": "o-contador-1-2",
+      "title": "O Contador (1/2)",
+      "image": "o-contador.jpg",
+      "year": 2016,
+      "duration": "2h 8 min",
+      "genres": [
+        "Ação"
+      ],
+      "rating": "14+",
+      "text": "É um dos meus dois filmes favoritos de ação, um gênero que adoro. Ben Affleck, um dos meus atores preferidos, entrega uma atuação incrível em cenas de pura adrenalina. O fato de o protagonista ser autista torna a história ainda mais interessante e cheia de camadas envolventes.",
+      "trailer": "https://www.youtube.com/watch?v=AP3fTyPoxgQ"
+    },
+    {
+      "rank": 14,
+      "slug": "encontro-de-casais",
+      "title": "Encontro de Casais",
+      "image": "encontro-de-casais.jpg",
+      "year": 2009,
+      "duration": "1h 53 min",
+      "genres": [
+        "Romance",
+        "Comédia"
+      ],
+      "rating": "14+",
+      "text": "É uma comédia romântica que me fez dar muitas risadas. O filme é super engraçado e ainda faz a gente imaginar como seria viver as mesmas situações em casal. É leve, divertido e perfeito para quem gosta de histórias que misturam humor e romance de forma descontraída.",
+      "trailer": "https://www.youtube.com/watch?v=CzHoDZx0Qnw"
+    },
+    {
+      "rank": 15,
+      "slug": "guerra-e-guerra",
+      "title": "Guerra É Guerra",
+      "image": "guerra-e-guerra.jpg",
+      "year": 2012,
+      "duration": "1h 43 min",
+      "genres": [
+        "Romance",
+        "Comédia"
+      ],
+      "rating": "12+",
+      "text": "É uma comédia romântica que adoro. O filme é muito engraçado e ainda mistura ação na medida certa, deixando tudo ainda mais divertido. Dei muitas risadas com as situações inusitadas e a química dos personagens. É perfeito para quem gosta de humor com adrenalina!",
+      "trailer": "https://www.youtube.com/watch?v=Keq7RgaI-N8"
+    },
+    {
+      "rank": 16,
+      "slug": "velozes-e-furiosos",
+      "title": "Velozes e Furiosos",
+      "image": "velozes-e-furiosos.jpg",
+      "year": 2001,
+      "duration": "1h 46 min",
+      "genres": [
+        "Ação"
+      ],
+      "rating": "14+",
+      "text": "O primeiro Velozes e Furiosos tem um lugar especial pra mim. Foi o começo de uma saga que me conquistou de cara, não só pelas corridas e carros incríveis, mas também pela atmosfera urbana, a cultura das ruas e aquela tensão entre o Brian e o Toretto que prende a atenção. Gosto de como o filme mistura ação, velocidade e emoção, tudo com um estilo que marcou uma geração.",
+      "trailer": "https://www.youtube.com/watch?v=DXc8tiB8TBI"
+    },
+    {
+      "rank": 17,
+      "slug": "velozes-furiosos",
+      "title": "+ Velozes + Furiosos",
+      "image": "velozes-furiosos.jpg",
+      "year": 2003,
+      "duration": "1h 47 min",
+      "genres": [
+        "Ação"
+      ],
+      "rating": "14+",
+      "text": "Esse filme marcou minha adolescência! Gosto dele não só pelas cenas de ação insanas e pelas corridas eletrizantes, mas também pelo sentimento de lealdade e família que ele transmite. A química entre os personagens, os carros tunados, a trilha sonora, tudo me prende do começo ao fim. É adrenalina pura, com aquele toque emocional que faz a diferença.",
+      "trailer": "https://www.youtube.com/watch?v=ONs4_PtakGc"
+    },
+    {
+      "rank": 18,
+      "slug": "as-mil-palavras",
+      "title": "As Mil Palavras",
+      "image": "as-mil-palavras.jpg",
+      "year": 2012,
+      "duration": "1h 31 min",
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "rating": "12+",
+      "text": "É uma comédia que realmente me impressionou. Apesar de ser engraçado, o filme traz um enredo inteligente e repleto de ensinamentos profundos e reflexivos. A mistura de humor com lições sobre a importância da comunicação, das palavras e do perdão tornam essa história divertida e cheia de significado.",
+      "trailer": "https://www.youtube.com/watch?v=Wl7uBshBIlU"
+    },
+    {
+      "rank": 19,
+      "slug": "corra",
+      "title": "Corra",
+      "image": "corra.webp",
+      "year": 2017,
+      "duration": "1h 44 min",
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "rating": "14+",
+      "text": "É um filme apoteótico e genial que me prendeu do início ao fim. A trama é angustiante e viciante, com uma abordagem de extrema inteligência sobre temas raciais. Jordan Peele consegue misturar suspense, tensão e crítica social de forma única, criando uma experiência cinematográfica profunda e impactante.",
+      "trailer": "https://www.youtube.com/watch?v=mDGV5UucTu8"
+    },
+    {
+      "rank": 20,
+      "slug": "amor-a-toda-prova",
+      "title": "Amor a Toda Prova",
+      "image": "amor-a-toda-prova.jpg",
+      "year": 2011,
+      "duration": "1h 58 min",
+      "genres": [
+        "Romance",
+        "Comédia"
+      ],
+      "rating": "12+",
+      "text": "É uma comédia romântica que adoro! O filme é muito engraçado, cheio de surpresas e dilemas que tornam a trama ainda mais divertida e envolvente. Dei muitas risadas com as situações inusitadas e a química dos personagens. É uma história leve e irresistível!",
+      "trailer": "https://www.youtube.com/watch?v=WAZOAm3aiVM"
+    },
+    {
+      "rank": 21,
+      "slug": "harry-potter-franquia",
+      "title": "Harry Potter (franquia)",
+      "image": "harry-potter.jpg",
+      "year": 2001,
+      "duration": "2h 32 min",
+      "genres": [
+        "Fantasia"
+      ],
+      "rating": "Livre",
+      "text": "Essa franquia é especial para mim, pois comecei a assistir ainda criança e cresci junto com os filmes e os personagens. Adoro o tema fantasia, e a magia dessa saga me marcou profundamente. São histórias lendárias, envolventes e inesquecíveis que me transportam para esse mundo de fantasia.",
+      "trailer": "https://www.youtube.com/watch?v=VyHV0BRtdxo"
+    },
+    {
+      "rank": 22,
+      "slug": "no-limite-do-amanha",
+      "title": "No Limite do Amanhã",
+      "image": "no-limite-do-amanha.jpg",
+      "year": 2014,
+      "duration": "1h 53 min",
+      "genres": [
+        "Ação",
+        "Ficção científica"
+      ],
+      "rating": "14+",
+      "text": "É um filme de ação que adoro por seu enredo criativo e envolvente. A trama me lembra aqueles sonhos aleatórios e intensos que costumo ter hahaha, com muita adrenalina. É o tipo de filme que me prende do início ao fim e me faz querer assistir de novo.",
+      "trailer": "https://www.youtube.com/watch?v=EZ8N0l9brLM"
+    },
+    {
+      "rank": 23,
+      "slug": "os-estagiarios",
+      "title": "Os Estagiários",
+      "image": "os-estagiarios.webp",
+      "year": 2013,
+      "duration": "1h 59 min",
+      "genres": [
+        "Comédia"
+      ],
+      "rating": "12+",
+      "text": "É um filme que adoro, pois aborda tecnologia, algo com que trabalho e sou apaixonado. Ele mostra os desafios e dilemas do ambiente corporativo em empresas de tecnologia, além do crescimento pessoal e profissional dos personagens. É fascinante e superengraçado, com cenas que arrancam boas risadas enquanto retratam situações que muitos como eu podem se identificar.",
+      "trailer": "https://www.youtube.com/watch?v=iJNvxWemhI4"
+    },
+    {
+      "rank": 24,
+      "slug": "vizinhos-imediatos-de-3-grau",
+      "title": "Vizinhos Imediatos de 3º Grau",
+      "image": "vizinhos-imediatos-de-3-grau.avif",
+      "year": 2012,
+      "duration": "1h 42 min",
+      "genres": [
+        "Comédia",
+        "Ficção científica"
+      ],
+      "rating": "12+",
+      "text": "É uma comédia besteirol que adoro porque me faz morrer de rir. A mistura de suspense, ficção científica e humor é simplesmente perfeita. É aquele tipo de filme que não se leva a sério, mas entrega momentos hilários e surpreendentes, garantindo boas risadas do início ao fim.",
+      "trailer": "https://www.youtube.com/watch?v=P7-xrBBPu6M"
+    },
+    {
+      "rank": 25,
+      "slug": "avatar-franquia",
+      "title": "Avatar (franquia)",
+      "image": "avatar.webp",
+      "year": 2009,
+      "duration": "2h 42 min",
+      "genres": [
+        "Ficção científica",
+        "Ação"
+      ],
+      "rating": "12+",
+      "text": "Avatar e Avatar: O Caminho da Água me encantam por serem ficção científica e aventura com mensagens fortes sobre a natureza. Adoro como me transportam para um mundo de cores vibrantes, um ecossistema fascinante e único. Adoro a experiência imersiva que esses filmes me proporcionam.",
+      "trailer": "https://www.youtube.com/watch?v=5PSNL1qE6VY&t=62s"
+    },
+    {
+      "rank": 26,
+      "slug": "dia-d",
+      "title": "Dia D",
+      "image": "dia-d.webp",
+      "year": 2026,
+      "duration": "2h 25 min",
+      "genres": [
+        "Ficção científica",
+        "Ação"
+      ],
+      "rating": "12+",
+      "text": "Dia D me pegou de jeito por misturar ficção com um medo real. Spielberg cria um suspense sobre segredos do governo que sufoca. Adoro como ele transforma uma revelação em algo tão humano e tenso. Saí do cinema pensando no que é verdade e no que preferimos esconder.",
+      "trailer": "https://www.youtube.com/watch?v=cuAQK4KZZO0"
+    },
+    {
+      "rank": 27,
+      "slug": "par-perfeito",
+      "title": "Par Perfeito",
+      "image": "par-perfeito.jpg",
+      "year": 2010,
+      "duration": "1h 40 min",
+      "genres": [
+        "Comédia",
+        "Ação"
+      ],
+      "rating": "14+",
+      "text": "É um filme que adoro porque mistura comédia romântica e ação de forma única. Ele traz muita adrenalina, risadas e plot twists inesperados. É divertido e envolvente, perfeito para quem curte romance com um toque explosivo!",
+      "trailer": "https://www.youtube.com/watch?v=c8AK20-29dc"
+    },
+    {
+      "rank": 28,
+      "slug": "jurassic-park-world-franquia",
+      "title": "Jurassic Park / Jurassic World (franquia)",
+      "image": "jurassic-park.jpg",
+      "year": 1993,
+      "duration": "2h 7 min",
+      "genres": [
+        "Aventura",
+        "Ficção científica"
+      ],
+      "rating": "Livre",
+      "text": "A franquia Jurassic Park/World é uma das minhas favoritas porque une nostalgia, uma trilha sonora icônica e a sensação de viver no mundo dos dinossauros.",
+      "trailer": "https://www.youtube.com/watch?v=QWBKEmWWL38"
+    },
+    {
+      "rank": 29,
+      "slug": "batman-o-cavaleiro-das-trevas-ressurge",
+      "title": "Batman: O Cavaleiro das Trevas Ressurge",
+      "image": "ba-tman.jpg",
+      "year": 2012,
+      "duration": "2h 44 min",
+      "genres": [
+        "Ação",
+        "Thriller"
+      ],
+      "rating": "12+",
+      "text": "O melhor roteiro para um filme de herói, é impecável, e a forma como o Batman se supera e retorna triunfante é simplesmente apoteótica. Como fã do Batman, esse filme é único, com uma conclusão épica para a trilogia.",
+      "trailer": "https://www.youtube.com/watch?v=q8ncjHylG6c"
+    },
+    {
+      "rank": 30,
+      "slug": "a-mumia-1-2",
+      "title": "A Múmia (1/2)",
+      "image": "a-mumia.jpg",
+      "year": 1999,
+      "duration": "2h 4 min",
+      "genres": [
+        "Aventura",
+        "Ação"
+      ],
+      "rating": "12+",
+      "text": "Eu adoro A Múmia e O Retorno da Múmia por sua combinação perfeita de ação e mitologia egípcia. Sou fascinado pelos mistérios das múmias e mitos antigos, e esses filmes exploram tudo isso de maneira envolvente e mística.",
+      "trailer": "https://www.youtube.com/watch?v=C8KTgr-pgds"
+    },
+    {
+      "rank": 31,
+      "slug": "show-de-vizinha",
+      "title": "Show de Vizinha",
+      "image": "show-de-vizinha.jpg",
+      "year": 2004,
+      "duration": "1h 49 min",
+      "genres": [
+        "Comédia romântica"
+      ],
+      "rating": "14+",
+      "text": "Show de Vizinha é pura nostalgia pra mim. Gosto da mistura divertida entre comédia e um romance totalmente improvável, entre uma atriz de filmes adultos e um jovem nerd sonhador. O filme tem aquele clima leve dos anos 2000, com cenas engraçadas, reviravoltas e uma trilha sonora marcante. É uma história que, apesar de absurda, me faz rir e até torcer por esse casal tão fora do padrão.",
+      "trailer": "https://www.youtube.com/watch?v=3wJPogJ14R0"
+    },
+    {
+      "rank": 32,
+      "slug": "maze-runner-franquia",
+      "title": "Maze Runner (franquia)",
+      "image": "maze-runner.jpg",
+      "year": 2014,
+      "duration": "1h 53 min",
+      "genres": [
+        "Ficção científica",
+        "Ação"
+      ],
+      "rating": "14+",
+      "text": "Eu sou fã dessa franquia porque ela é uma das distopias mais intensas e envolventes que já vi. A sensação de tensão constante e o cenário opressor me transportam para um mundo fascinante. Além disso, a conexão com os personagens é impossível de evitar, o que torna a trama ainda mais cativante e emocionante.",
+      "trailer": "https://www.youtube.com/watch?v=ql4epTOWdNg"
+    },
+    {
+      "rank": 33,
+      "slug": "deuses-do-egito",
+      "title": "Deuses do Egito",
+      "image": "deuses-do-egito.jpg",
+      "year": 2016,
+      "duration": "2h 7 min",
+      "genres": [
+        "Fantasia",
+        "Aventura"
+      ],
+      "rating": "12+",
+      "text": "Eu adoro o filme porque ele mergulha na mitologia egípcia, uma das minhas favoritas. O enredo, que traz deuses poderosos e cenas épicas, me transporta para um mundo místico e cheio de fantasia. A maneira como a história é contada e a estética visual são simplesmente incríveis..",
+      "trailer": "https://www.youtube.com/watch?v=BG-2R-rMX5Q"
+    },
+    {
+      "rank": 34,
+      "slug": "aquaman",
+      "title": "Aquaman",
+      "image": "aquaman.jpg",
+      "year": 2018,
+      "duration": "2h 23 min",
+      "genres": [
+        "Ação",
+        "Aventura"
+      ],
+      "rating": "12+",
+      "text": "Eu sou completamente fascinado por Aquaman. O filme tem tudo o que um ótimo filme de herói precisa: uma história envolvente, efeitos visuais incríveis e uma imersão total no mundo subaquático.",
+      "trailer": "https://www.youtube.com/watch?v=90bG43JcwRE"
+    },
+    {
+      "rank": 35,
+      "slug": "passageiros",
+      "title": "Passageiros",
+      "image": "passageiros.jpg",
+      "year": 2016,
+      "duration": "1h 56 min",
+      "genres": [
+        "Ficção científica",
+        "Romance"
+      ],
+      "rating": "12+",
+      "text": "É um filme que mistura distopia com dilemas morais profundos. Explora não só o futuro distópico, mas também questões emocionais e éticas que fazem a gente refletir. O filme é genial porque me faz pensar sobre escolhas, solidão e sacrifícios. Definitivamente, uma obra que me faz pensar muito após os créditos finais.",
+      "trailer": "https://www.youtube.com/watch?v=zCTy32c2LSE"
+    },
+    {
+      "rank": 36,
+      "slug": "sem-limites",
+      "title": "Sem Limites",
+      "image": "sem-limites.jpg",
+      "year": 2011,
+      "duration": "1h 45 min",
+      "genres": [
+        "Thriller",
+        "Ficção científica"
+      ],
+      "rating": "14+",
+      "text": "É um filme que me faz imaginar o que eu faria se tivesse acesso ao poder ilimitado da mente humana. A ideia de desbloquear todo o potencial do cérebro me fascina. A trama é criativa, cheia de reviravoltas e me prende, deixando a sensação de que qualquer um poderia ser o protagonista. É impossível não querer viver essa experiência.",
+      "trailer": "https://www.youtube.com/watch?v=JMU_ksS3fq4"
+    },
+    {
+      "rank": 37,
+      "slug": "golpe-duplo",
+      "title": "Golpe Duplo",
+      "image": "golpe-duplo.jpg",
+      "year": 2015,
+      "duration": "1h 45 min",
+      "genres": [
+        "Romance",
+        "Ação"
+      ],
+      "rating": "14+",
+      "text": "É um filme que me prende por várias razões. Além de ser protagonizado por Will Smith, um dos meus atores favoritos, ele mergulha no mundo organizado do crime, cheio de luxo, ostentação e muita adrenalina. As reviravoltas e plot twists são de deixar qualquer um sem fôlego.",
+      "trailer": "https://www.youtube.com/watch?v=xv7tlO-4kEg"
+    },
+    {
+      "rank": 38,
+      "slug": "jack-o-cacador-de-gigantes",
+      "title": "Jack, o Caçador de Gigantes",
+      "image": "jack-o-cacador-de-gigantes.jpg",
+      "year": 2013,
+      "duration": "1h 54 min",
+      "genres": [
+        "Aventura"
+      ],
+      "rating": "10+",
+      "text": "Jack: O Caçador de Gigantes é a adaptação live action perfeita de uma das minhas histórias infantis favoritas. A mistura de leveza com tensão cria uma atmosfera que me prende do início ao fim. É um filme emocionante, com cenas de tirar o fôlego, e me faz reviver a magia da minha infância de maneira épica.",
+      "trailer": "https://www.youtube.com/watch?v=y6CkhiE-KuQ"
+    },
+    {
+      "rank": 39,
+      "slug": "perdido-em-marte",
+      "title": "Perdido em Marte",
+      "image": "perdido-em-marte.jpg",
+      "year": 2015,
+      "duration": "2h 24 min",
+      "genres": [
+        "Ficção científica"
+      ],
+      "rating": "12+",
+      "text": "É um filme fascinante porque retrata de forma realista os desafios humanos em Marte, algo que pode se tornar realidade em breve. Fico completamente imerso nas tentativas de sobrevivência do protagonista, como se eu estivesse realmente abandonado lá, lutando contra o tempo e as adversidades.",
+      "trailer": "https://www.youtube.com/watch?v=tCAgtzMUCaA&t=37s"
+    },
+    {
+      "rank": 40,
+      "slug": "obsessao",
+      "title": "Obsessão",
+      "image": "obsessao.jpg",
+      "year": 2025,
+      "duration": "1h 48 min",
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "rating": "18+",
+      "text": "Esse filme me assombrou nos mínimos detalhes. O terror está até no jeito que a protagonista age e se mexe, tem algo macabro ali. É daqueles filmes que grudam na cabeça e não saem por horas. Saí do cinema pensando e repensando cada cena, e em como deve ser difícil ter alguém obcecado assim por alguém, o filme implícitamente trás o questionamento: \"Cuidado com o que você deseja\"!",
+      "trailer": "https://www.youtube.com/watch?v=OYueQyeNgOk"
+    },
+    {
+      "rank": 41,
+      "slug": "o-homem-invisivel",
+      "title": "O Homem Invisível",
+      "image": "o-homem-invisivel.jpg",
+      "year": 2020,
+      "duration": "2h 4 min",
+      "genres": [
+        "Ficção científica",
+        "Suspense"
+      ],
+      "rating": "14+",
+      "text": "O Homem Invisível me surpreendeu do começo ao fim. Gosto da forma como o suspense é construído, com tensão psicológica e um clima angustiante que prende totalmente. A ideia de um inimigo que ninguém vê, mas que está sempre presente, me deixou inquieto. Além disso, o filme aborda temas como abuso e controle de forma inteligente e perturbadora. É um suspense moderno, impactante e muito bem feito.",
+      "trailer": "https://www.youtube.com/watch?v=YJs96ZqAfv4"
+    },
+    {
+      "rank": 42,
+      "slug": "superman",
+      "title": "Superman",
+      "image": "superman-legacy.jpg",
+      "year": 2025,
+      "duration": "2h 9 min",
+      "genres": [
+        "Ficção científica"
+      ],
+      "rating": "14+",
+      "text": "Superman me agradou com sua nova energia. A interpretação do David Corenswet traz um herói carismático, vulnerável e cheio de humanidade. Curti a proposta de explorar temas atuais como identidade, imigrantes e responsabilidade global, com humor e esperança, resgatando o espírito clássico do Superman. É um sopro de otimismo que redefiniu esse símbolo lendário.",
+      "trailer": "https://www.youtube.com/watch?v=6HsfXtgcAE4"
+    },
+    {
+      "rank": 43,
+      "slug": "f1-o-filme",
+      "title": "F1: O Filme",
+      "image": "f1.jpg",
+      "year": 2025,
+      "duration": "2h 35 min",
+      "genres": [
+        "Drama"
+      ],
+      "rating": "12+",
+      "text": "Esse filme me conquistou desde os primeiros minutos. Sempre fui fascinado pela Fórmula 1, não só pela velocidade, mas pela precisão, estratégia e emoção que ela carrega. Esse filme vai além das pistas: ele mergulha no universo dos pilotos, nas rivalidades históricas, nas decisões de milésimos de segundo que definem campeões. Tudo isso me prende e me faz vibrar como se eu estivesse no grid de largada. É mais do que um filme sobre corrida, é um tributo à genialidade do automobilismo.",
+      "trailer": "https://www.youtube.com/watch?v=ZiDphkXCZsQ"
+    },
+    {
+      "rank": 44,
+      "slug": "the-batman",
+      "title": "The Batman",
+      "image": "the-batman.jpg",
+      "year": 2022,
+      "duration": "2h 56 min",
+      "genres": [
+        "Ficção científica"
+      ],
+      "rating": "14+",
+      "text": "É um filme incrível que mostra o início do Cavaleiro das Trevas em uma Gotham deslumbrante e sombria. O filme me prende pela atmosfera tensa e pelos personagens icônicos, como o Charada e a Mulher-Gato. O Batman, mais sombrio e sanguinário, é fascinante, trazendo uma nova perspectiva ao herói.",
+      "trailer": "https://www.youtube.com/watch?v=mqqft2x_Aa4"
+    },
+    {
+      "rank": 45,
+      "slug": "thor-ragnarok",
+      "title": "Thor: Ragnarok",
+      "image": "thor-ragnarok.jpg",
+      "year": 2017,
+      "duration": "2h 10 min",
+      "genres": [
+        "Aventura",
+        "Ficção científica"
+      ],
+      "rating": "12+",
+      "text": "É um dos meus filmes favoritos do UCM, pois além de ser crucial para os desdobramentos da franquia, tem efeitos visuais incríveis e uma dose perfeita de humor e adrenalina. A interação entre os personagens, a trama envolvente e as cenas épicas me mantêm vidrado do começo ao fim!",
+      "trailer": "https://www.youtube.com/watch?v=UvNnqWLruXA"
+    },
+    {
+      "rank": 46,
+      "slug": "michael",
+      "title": "Michael",
+      "image": "michael.jpg",
+      "year": 2026,
+      "duration": "2h 7 min",
+      "genres": [
+        "Drama"
+      ],
+      "rating": "12+",
+      "text": "Michael me transportou direto pros anos 80. É tão fiel em cada detalhe que parece que eu estava no auge da carreira dele. As coreografias, a interpretação do sobrinho do Michael, tudo impecável. Os momentos mais marcantes da vida dele estão ali, com respeito e emoção. É uma homenagem linda ao maior artista de todos os tempos. Saí do cinema arrepiado.",
+      "trailer": "https://www.youtube.com/watch?v=OYueQyeNgOk"
+    },
+    {
+      "rank": 47,
+      "slug": "infiltrado",
+      "title": "Infiltrado",
+      "image": "infiltrado.jpg",
+      "year": 2021,
+      "duration": "1h 59 min",
+      "genres": [
+        "Ação",
+        "Suspense"
+      ],
+      "rating": "16+",
+      "text": "Esse é um daqueles filmes que faz minha dopamina explodir! Jason Statham, mestre da ação, entrega uma performance intensa em uma trama de vingança implacável. As cenas de ação são brutais e cheias de tensão, e a reviravolta da história me prendeu do começo ao fim. É o tipo de filme que me faz vibrar com cada golpe e cada estratégia do protagonista!",
+      "trailer": "https://www.youtube.com/watch?v=VUi2OHA0_sw"
+    },
+    {
+      "rank": 48,
+      "slug": "garota-exemplar",
+      "title": "Garota Exemplar",
+      "image": "garota-exemplar.jpg",
+      "year": 2014,
+      "duration": "2h 29 min",
+      "genres": [
+        "Suspense"
+      ],
+      "rating": "14+",
+      "text": "É um thriller que me prendeu do início ao fim! Ben Affleck, um dos meus atores favoritos, entrega uma atuação impecável em meio a uma trama cheia de reviravoltas alucinantes. O filme joga com minha percepção, me fazendo duvidar da integridade do protagonista a cada cena. Suspense apoteótico, tenso e imprevisível, do jeito que eu gosto!",
+      "trailer": "https://www.youtube.com/watch?v=tKwEdRC26xA"
+    },
+    {
+      "rank": 49,
+      "slug": "gladiador",
+      "title": "Gladiador",
+      "image": "gladiador.jpg",
+      "year": 2000,
+      "duration": "2h 35 min",
+      "genres": [
+        "Drama"
+      ],
+      "rating": "14+",
+      "text": "Gladiador é um daqueles filmes que me pega na alma. A história de honra, vingança e superação do Maximus me emociona toda vez. A força do personagem, mesmo diante das perdas e injustiças, me inspira profundamente. A trilha sonora é épica, a fotografia é belíssima e a atuação de Russell Crowe é simplesmente inesquecível. É mais do que um filme de guerra, é uma lição sobre coragem e dignidade.",
+      "trailer": "https://www.youtube.com/watch?v=P5ieIbInFpg"
+    },
+    {
+      "rank": 50,
+      "slug": "devoradores-de-estrelas",
+      "title": "Devoradores de Estrelas",
+      "image": "devoradores-de-estrelas.jpg",
+      "year": 2026,
+      "duration": "2h 36 min",
+      "genres": [
+        "Ficção científica"
+      ],
+      "rating": "14+",
+      "text": "Devoradores de Estrelas me conquistou pela leveza. Gosto de ver a conexão entre duas criaturas de planetas diferentes lutando pelo mesmo objetivo, e o quão solidário um foi com o outro. A estética é um show à parte, cheia de cores vibrantes e cenários de tirar o fôlego. O Ryan Gosling segura o filme com carisma e humor.",
+      "trailer": "https://www.youtube.com/watch?v=EFjc_qHrnsQ"
+    }
+  ]
+}

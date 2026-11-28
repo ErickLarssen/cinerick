@@ -1,0 +1,42 @@
+---
+import Icon from './Icon.astro';
+import { categories, categoryUrl } from '../lib/data';
+const metade = Math.ceil(categories.length / 2);
+---
+<footer class="rodape">
+  <div class="wrap">
+    <div class="rodape-grade">
+      <div>
+        <a href="/" class="marca"><Icon name="marca" /><span>CIN<b>ERICK</b></span></a>
+        <p>Filmes, séries, animações e personagens que marcaram a minha vida, em contagens regressivas. Um projeto de Erick Silva.</p>
+        <div class="rodape-redes">
+          <a href="https://www.instagram.com/elarssen.design/" target="_blank" rel="noopener" aria-label="Instagram"><Icon name="instagram" /></a>
+          <a href="https://www.linkedin.com/in/ericklarssen/" target="_blank" rel="noopener" aria-label="LinkedIn"><Icon name="linkedin" /></a>
+          <a href="https://github.com/ErickLarssen/" target="_blank" rel="noopener" aria-label="GitHub"><Icon name="github" /></a>
+          <a href="https://www.youtube.com/@ElarssenDesign/" target="_blank" rel="noopener" aria-label="YouTube"><Icon name="youtube" /></a>
+          <a href="https://wa.me/5511932245843" target="_blank" rel="noopener" aria-label="WhatsApp"><Icon name="whatsapp" /></a>
+        </div>
+      </div>
+      <div>
+        <h2>SALAS</h2>
+        <ul>{categories.slice(0, metade).map((c) => <li><a href={categoryUrl(c)}>{c.name}</a></li>)}</ul>
+      </div>
+      <div>
+        <h2>MAIS SALAS</h2>
+        <ul>{categories.slice(metade).map((c) => <li><a href={categoryUrl(c)}>{c.name}</a></li>)}</ul>
+      </div>
+      <div>
+        <h2>FAMÍLIA RICK</h2>
+        <ul>
+          <li><a href="https://garagerick.vercel.app/" target="_blank" rel="noopener">Garagerick</a></li>
+          <li><a href="https://cozinherick.vercel.app/" target="_blank" rel="noopener">Cozinherick</a></li>
+          <li><a href="https://ericksilva.site/" target="_blank" rel="noopener">Portfólio</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="rodape-fim">
+      <span>© {new Date().getFullYear()} Erick Silva</span>
+      <span>Imagens pertencem aos respectivos estúdios e detentores de direitos.</span>
+    </div>
+  </div>
+</footer>

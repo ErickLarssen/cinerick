@@ -1,0 +1,17 @@
+{
+  "name": "cinerick",
+  "type": "module",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/sora": "^5.3.0",
+    "@fontsource/michroma": "^5.3.0",
+    "astro": "^7.4.13",
+    "sharp": "^0.35.5"
+  }
+}

@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import Slideshow from '../components/Slideshow.astro';
+import Salas from '../components/Salas.astro';
+import Familia from '../components/Familia.astro';
+import { categories, HOME, img, unitLabel, excerpt, type Category } from '../lib/data';
+
+export function getStaticPaths() {
+  return categories.filter((c) => c.slug !== HOME).map((cat) => ({ params: { cat: cat.slug }, props: { cat } }));
+}
+const { cat } = Astro.props as { cat: Category };
+---
+<Base
+  title={`${cat.name} | Cinerick`}
+  description={`Contagem regressiva de ${cat.name.toLowerCase()}: ${unitLabel(cat, cat.items.length)}, do último ao primeiro lugar. ${excerpt(cat.intro, 90)}`}
+  image={img(cat.cover)}
+  current={cat.slug}
+>
+  <Slideshow cat={cat} />
+  <Salas current={cat.slug} />
+  <Familia />
+</Base>

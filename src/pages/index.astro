@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import Slideshow from '../components/Slideshow.astro';
+import Salas from '../components/Salas.astro';
+import Familia from '../components/Familia.astro';
+import { getCategory, HOME, img } from '../lib/data';
+const cat = getCategory(HOME);
+---
+<Base
+  title="Cinerick | Cinefilia em 50 atos"
+  description="Meus filmes, séries, animações e personagens favoritos em contagens regressivas, do último colocado até o primeiro lugar."
+  image={img(cat.cover)}
+  current={HOME}
+>
+  <Slideshow cat={cat} />
+  <Salas current={HOME} />
+  <Familia />
+</Base>

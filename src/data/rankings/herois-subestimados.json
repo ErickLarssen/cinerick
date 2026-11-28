@@ -1,0 +1,154 @@
+{
+  "slug": "herois-subestimados",
+  "legacyFile": "herois-subestimados.html",
+  "order": 10,
+  "name": "Heróis subestimados",
+  "headline": "Top 10: heróis subestimados",
+  "group": "Personagens",
+  "kind": "personagem",
+  "cover": "herois-subestimados.jpg",
+  "introImage": "herois-subestimados-capa.jpg",
+  "intro": "Eles não têm filmes milionários, nem sempre estão nos pôsteres, mas entregam tudo nas histórias. Esta é a seção dos heróis subestimados: corajosos, leais e, muitas vezes, ignorados pelo grande público. Aqui, cada personagem prova que não é preciso fama para ser lendário. São figuras que brilham nos bastidores, que salvam o dia mesmo sem aplausos. Se você curte descobrir joias escondidas do universo dos super-heróis, prepare-se para ser surpreendido(a).",
+  "items": [
+    {
+      "rank": 1,
+      "slug": "demolidor",
+      "title": "Demolidor",
+      "image": "demolidor.jpg",
+      "tags": [
+        "Matt Murdock",
+        "Sentidos Aguçados",
+        "Vingadores"
+      ],
+      "badge": "Hell’s Kitchen",
+      "text": "Demolidor é um herói que admiro profundamente pela sua força diante da adversidade. Apesar de ser cego, ele enxerga o mundo com uma sensibilidade e determinação que me inspiram todos os dias. Seus sentidos aguçados e habilidades marciais impressionantes fazem dele um combatente implacável pela justiça, mesmo quando enfrenta seus próprios demônios internos. Para mim, Demolidor é a personificação da coragem, da resiliência e do espírito indomável que transforma fraquezas em forças, um verdadeiro símbolo de superação e justiça",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Demolidor"
+    },
+    {
+      "rank": 2,
+      "slug": "falcao-negro",
+      "title": "Falcão Negro",
+      "image": "falcao-negro.webp",
+      "tags": [
+        "Sam Wilson",
+        "Voo com asa tecnológica",
+        "Vingadores"
+      ],
+      "badge": "Novo Capitão América",
+      "text": "Falcão Negro é um herói que admiro pela sua coragem inabalável e habilidades aéreas impressionantes. Seu domínio do voo e combate aéreo, junto com sua visão estratégica, fazem dele um guerreiro completo e confiável. Para mim, ele representa a liberdade e a força de quem nunca desiste, enfrentando desafios com determinação e lealdade. Falcão Negro prova que, com coragem e propósito, podemos superar qualquer tempestade e proteger o que amamos.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Falc%C3%A3o_(Marvel_Comics)#:~:text=Falc%C3%A3o%20(Samuel%20Thomas%20%22Sam%22,117%20(Setembro%20de%201969)."
+    },
+    {
+      "rank": 3,
+      "slug": "senhor-fantastico",
+      "title": "Senhor Fantástico",
+      "image": "homem-elastico.jpg",
+      "tags": [
+        "Reed Richards",
+        "Gênio Científico",
+        "Quarteto Fantástico"
+      ],
+      "badge": "Corpo Maleável",
+      "text": "Senhor Fantástico é um herói que me inspira pela sua inteligência brilhante e capacidade de adaptação. Seu poder de esticar e moldar seu corpo reflete sua mente flexível e criativa, sempre buscando soluções inovadoras para os desafios mais complexos. Além de seus poderes impressionantes, admiro profundamente sua liderança firme e seu compromisso com a equipe do Quarteto Fantástico. Para mim, ele representa a união perfeita entre ciência, coragem e coração, a verdadeira essência de um herói completo.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Senhor_Fant%C3%A1stico"
+    },
+    {
+      "rank": 4,
+      "slug": "homem-formiga",
+      "title": "Homem-Formiga",
+      "image": "homem-formiga.jpg",
+      "tags": [
+        "Scott Lang",
+        "Encolhe e cresce",
+        "Vingadores"
+      ],
+      "badge": "Tecnologia Pym",
+      "text": "Homem-Formiga é um herói que me conquista pela sua combinação única de inteligência, humor e habilidades extraordinárias. Seu poder de encolher de tamanho, mantendo a força de um gigante, mostra o quanto ele é versátil e astuto em combate. Além disso, admiro sua capacidade de enfrentar desafios enormes com leveza e coragem, provando que o tamanho não define a grandeza de um herói. Para mim, o Homem-Formiga é a prova viva de que determinação, criatividade e um coração valente são forças que superam qualquer obstáculo.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Homem-Formiga_(Scott_Lang)"
+    },
+    {
+      "rank": 5,
+      "slug": "viuva-negra",
+      "title": "Viúva Negra",
+      "image": "viuva-negra.jpg",
+      "tags": [
+        "Natasha Romanov",
+        "Treinamento de elite",
+        "Vingadores"
+      ],
+      "badge": "Espiã",
+      "text": "Viúva Negra é uma heroína que admiro profundamente pela sua força, resiliência e inteligência aguçada. Sem superpoderes, ela se destaca pela maestria em artes marciais, furtividade e estratégia, sendo uma verdadeira guerreira em qualquer batalha. Para mim, ela representa o poder da superação e da redenção, uma mulher que transformou seu passado difícil em motivação para proteger aqueles que ama. A Viúva Negra prova que coragem e coração são as armas mais poderosas de um herói.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Vi%C3%BAva_Negra_(Natasha_Romanova)"
+    },
+    {
+      "rank": 6,
+      "slug": "robin",
+      "title": "Robin",
+      "image": "robin.webp",
+      "tags": [
+        "Dick Grayson",
+        "Parceiro do Batman",
+        "Jovens Titãs"
+      ],
+      "badge": "Acrobata",
+      "text": "Robin, para mim, é o exemplo perfeito de determinação e coragem. Apesar de não ter superpoderes, sua habilidade incrível em combate, agilidade e inteligência estratégica o tornam um herói formidável. O que mais admiro é como ele supera seus limites constantemente, assumindo o legado do Batman com paixão e autenticidade. Robin representa a força da vontade humana, mostrando que o verdadeiro poder vem da disciplina, do coração e da luta por justiça.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Dick_Grayson"
+    },
+    {
+      "rank": 7,
+      "slug": "mutano",
+      "title": "Mutano",
+      "image": "mutano.jpg",
+      "tags": [
+        "Gar Logan",
+        "Transformação Animal",
+        "Jovens Titãs"
+      ],
+      "badge": "Metamorfo",
+      "text": "Mutano é um herói que me encanta pela sua habilidade única de se transformar em qualquer animal, mostrando uma força versátil e um espírito livre. Seu poder físico é impressionante, mas o que mais me toca é a sua coragem em enfrentar desafios mesmo quando ainda está descobrindo quem realmente é. Para mim, Mutano representa o crescimento, a adaptabilidade e a força interior que surgem quando abraçamos nossa verdadeira identidade. Ele é a prova de que poder e coração andam juntos, e que ser diferente é uma fonte de grandeza.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Mutano"
+    },
+    {
+      "rank": 8,
+      "slug": "sentinela",
+      "title": "Sentinela",
+      "image": "sentinela.jpg",
+      "tags": [
+        "Poder de 1 milhão de sóis",
+        "Memória instável",
+        "Thunderbolts | Vingadores"
+      ],
+      "badge": "Nível Ômega",
+      "text": "Sentinela é um herói que me fascina pela sua força brutal e resistência quase imbatível, mas o que realmente me conquista é a complexidade dele como personagem. Apesar do poder físico incrível que o torna um verdadeiro gigante em batalha, ele carrega dentro de si uma luta interna que humaniza suas ações. Para mim, Sentinela representa a força crua que pode ser guiada pela determinação e pela vontade de proteger, mesmo quando o caminho não é fácil. Ele mostra que, por trás do poder, existe sempre um coração batalhador e cheio de coragem.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Sentinela_(Robert_Reynolds)"
+    },
+    {
+      "rank": 9,
+      "slug": "sersi",
+      "title": "Sersi",
+      "image": "sersi.webp",
+      "tags": [
+        "Poder de transmutação",
+        "Eterna e empática",
+        "Eternos | Vingadores"
+      ],
+      "badge": "Cósmica",
+      "text": "Sersi é uma heroína que me fascina não só pela sua imensa força e habilidade de transformar a matéria ao seu redor, mas também pela profunda empatia que ela carrega. Sua capacidade de manipular o mundo físico reflete um poder quase divino, que ela usa com sabedoria e compaixão para proteger a humanidade. Para mim, Sersi é a prova viva de que poder e sensibilidade podem caminhar juntos, mostrando que a verdadeira grandeza está em usar uma força tão colossal com um coração aberto e cheio de amor!",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Sersi"
+    },
+    {
+      "rank": 10,
+      "slug": "senhor-das-estrelas",
+      "title": "Senhor das Estrelas",
+      "image": "senhor-das-estrelas.jpg",
+      "tags": [
+        "Peter Quill",
+        "Humano-Celestial",
+        "Guardiões da Galáxia | Vingadores"
+      ],
+      "badge": "Element Guns",
+      "text": "Senhor das Estrelas sempre teve minha admiração pela sua irreverência e jeito descontraído, mas por trás da diversão tem um cara que carrega uma história complexa e um coração enorme. Gosto da forma como ele equilibra a leveza do humor com momentos de coragem e liderança inesperada. Peter Quill me inspira a não levar a vida tão a sério, mas também a valorizar as amizades verdadeiras e lutar pelo que importa, mesmo quando tudo parece perdido. Ele é o herói que prova que às vezes o jeito mais improvável é o que salva o dia.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Senhor_das_Estrelas_(Marvel_Comics)"
+    }
+  ]
+}

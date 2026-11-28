@@ -1,0 +1,129 @@
+{
+  "slug": "recentes",
+  "legacyFile": "recentes.html",
+  "order": 3,
+  "name": "Lançamentos recentes",
+  "headline": "Filmes recentes",
+  "group": "Filmes",
+  "kind": "obra",
+  "cover": "cine.jpg",
+  "introImage": "cine.jpg",
+  "intro": "Essa seleção reúne os filmes mais recentes que realmente me impactaram. Histórias e efeitos visuais impressionantes e roteiros inteligentes que mostram como o cinema continua evoluindo sem perder a capacidade de emocionar. São produções que me surpreenderam e deixaram aquela sensação de que o novo também pode ser memorável. Se você curte obras atuais com alma, essa sessão vai te prender do começo ao fim.",
+  "items": [
+    {
+      "rank": 1,
+      "slug": "pecadores",
+      "title": "Pecadores",
+      "image": "pecadores.jpg",
+      "year": 2025,
+      "duration": "2h 17 min",
+      "genres": [
+        "Terror",
+        "Aventura"
+      ],
+      "rating": "16+",
+      "text": "\"Pecadores\", de Ryan Coogler, me marcou profundamente. É raro encontrar um filme que una com tanta maestria terror, ação, questões raciais, música americana e a complexa história dos EUA. Cada elemento, por mais distinto que pareça, dialoga entre si e me entrega uma sensação única, como se eu estivesse presenciando uma verdadeira obra-prima cinematográfica.",
+      "trailer": "https://www.youtube.com/watch?v=e9kwQahD8YY"
+    },
+    {
+      "rank": 2,
+      "slug": "superman",
+      "title": "Superman",
+      "image": "superman-legacy.jpg",
+      "year": 2025,
+      "duration": "2h 9 min",
+      "genres": [
+        "Ficção científica"
+      ],
+      "rating": "14+",
+      "text": "Superman me agradou com sua nova energia. A interpretação do David Corenswet traz um herói carismático, vulnerável e cheio de humanidade. Curti a proposta de explorar temas atuais como identidade, imigrantes e responsabilidade global, com humor e esperança — resgatando o espírito clássico do Superman. É um sopro de otimismo que redefiniu esse símbolo lendário.",
+      "trailer": "https://www.youtube.com/watch?v=6HsfXtgcAE4"
+    },
+    {
+      "rank": 3,
+      "slug": "f1-o-filme",
+      "title": "F1: O Filme",
+      "image": "f1.jpg",
+      "year": 2025,
+      "duration": "2h 35 min",
+      "genres": [
+        "Drama"
+      ],
+      "rating": "12+",
+      "text": "Esse filme me conquistou desde os primeiros minutos. Sempre fui fascinado pela Fórmula 1 — não só pela velocidade, mas pela precisão, estratégia e emoção que ela carrega. Esse filme vai além das pistas: ele mergulha no universo dos pilotos, nas rivalidades históricas, nas decisões de milésimos de segundo que definem campeões. Tudo isso me prende e me faz vibrar como se eu estivesse no grid de largada. É mais do que um filme sobre corrida — é um tributo à genialidade do automobilismo.",
+      "trailer": "https://www.youtube.com/watch?v=ZiDphkXCZsQ"
+    },
+    {
+      "rank": 4,
+      "slug": "dia-d",
+      "title": "Dia D",
+      "image": "dia-d.webp",
+      "year": 2026,
+      "duration": "2h 25 min",
+      "genres": [
+        "Ficção científica",
+        "Ação"
+      ],
+      "rating": "12+",
+      "text": "Dia D me pegou de jeito por misturar ficção com um medo real. Spielberg cria um suspense sobre segredos do governo que sufoca. Adoro como ele transforma uma revelação em algo tão humano e tenso. Saí do cinema pensando no que é verdade e no que preferimos esconder.",
+      "trailer": "https://www.youtube.com/watch?v=cuAQK4KZZO0"
+    },
+    {
+      "rank": 5,
+      "slug": "michael",
+      "title": "Michael",
+      "image": "michael.jpg",
+      "year": 2026,
+      "duration": "2h 7 min",
+      "genres": [
+        "Drama"
+      ],
+      "rating": "12+",
+      "text": "Michael me transportou direto pros anos 80. É tão fiel em cada detalhe que parece que eu estava no auge da carreira dele. As coreografias, a interpretação do sobrinho do Michael, tudo impecável. Os momentos mais marcantes da vida dele estão ali, com respeito e emoção. É uma homenagem linda ao maior artista de todos os tempos. Saí do cinema arrepiado.",
+      "trailer": "https://www.youtube.com/watch?v=OYueQyeNgOk"
+    },
+    {
+      "rank": 6,
+      "slug": "obsessao",
+      "title": "Obsessão",
+      "image": "obsessao.jpg",
+      "year": 2025,
+      "duration": "1h 48 min",
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "rating": "14+",
+      "text": "Esse filme me assombrou nos mínimos detalhes. O terror está até no jeito que a protagonista age e se mexe, tem algo macabro ali. É daqueles filmes que grudam na cabeça e não saem por horas. Saí do cinema pensando e repensando cada cena, e em como deve ser difícil ter alguém obcecado assim por alguém, o filme implícitamente trás o questionamento: \"Cuidado com o que você deseja\"!",
+      "trailer": "https://www.youtube.com/watch?v=OYueQyeNgOk"
+    },
+    {
+      "rank": 7,
+      "slug": "quarteto-fantastico-primeiros-passos",
+      "title": "Quarteto Fantástico: Primeiros Passos",
+      "image": "quarteto-fantastico.jpg",
+      "year": 2025,
+      "duration": "1h 54 min",
+      "genres": [
+        "Ficção científica"
+      ],
+      "rating": "12+",
+      "text": "Primeiros Passos é a introdução perfeita pro grupo mais icônico das HQ's. Gostei de ver temas atuais tratados sem lacração, de forma inteligente. As lutas contra a Surfista Prateada e o Galactus são de tirar o fôlego. Saí do cinema feliz e com vontade de ver mais desse Quarteto.",
+      "trailer": "https://www.youtube.com/watch?v=EFjc_qHrnsQ"
+    },
+    {
+      "rank": 8,
+      "slug": "devoradores-de-estrelas",
+      "title": "Devoradores de Estrelas",
+      "image": "devoradores-de-estrelas.jpg",
+      "year": 2026,
+      "duration": "2h 36 min",
+      "genres": [
+        "Ficção científica"
+      ],
+      "rating": "14+",
+      "text": "Devoradores de Estrelas me conquistou pela leveza. Gosto de ver a conexão entre duas criaturas de planetas diferentes lutando pelo mesmo objetivo, e o quão solidário um foi com o outro. A estética é um show à parte, cheia de cores vibrantes e cenários de tirar o fôlego. O Ryan Gosling segura o filme com carisma e humor.",
+      "trailer": "https://www.youtube.com/watch?v=EFjc_qHrnsQ"
+    }
+  ]
+}

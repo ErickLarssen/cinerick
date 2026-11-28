@@ -1,147 +1,97 @@
 # 🎬 Cinerick
 
-Bem-vindo ao **Cinerick**, um site desenvolvido para reunir e exibir os **filmes, séries, animações e personagens favoritos** do criador, em um formato interativo e organizado por **categorias e preferências pessoais**.  
-Aqui, o cinema, a nostalgia se encontram em um só lugar!
+Meus filmes, séries, animações e personagens favoritos em rankings pessoais, do último colocado até o primeiro lugar.
 
-🎥 [Acesse o site aqui!](https://cinerickonline.netlify.app/)
+🎥 [cinerickonline.netlify.app](https://cinerickonline.netlify.app/)
 
----
+Faz parte da família de sites pessoais com rankings dos meus favoritos:
 
-## 🤝 Projetos Irmãos
-
-O **Cinerick** faz parte de uma família de sites pessoais com rankings dos meus favoritos:
-
-- 🚗 [**Garagerick**](https://garagerick.vercel.app/) — meus carros e motos favoritos
-- 🍳 [**Cozinherick**](https://cozinherick.vercel.app/) — meus pratos favoritos
-- 💼 [**Portfólio**](https://ericksilva.site/) — ericksilva.site
+- 🚗 [Garagerick](https://garagerick.vercel.app/): carros e motos
+- 🍳 [Cozinherick](https://cozinherick.vercel.app/): pratos
+- 💼 [Portfólio](https://ericksilva.site/)
 
 ---
 
-## 🌟 Sobre o Projeto
+## O que tem no site
 
-O **Cinerick** nasceu da ideia de compartilhar uma **visão pessoal e apaixonada** sobre o mundo do entretenimento.  
-Cada página apresenta um tema específico, desde **super-heróis**, **vilões**, **animações**, até **filmes nostálgicos** e **lançamentos recentes**, tudo exibido em uma interface leve, visualmente agradável e fácil de navegar.
+- **12 rankings em contagem regressiva** (Top 50 filmes, filmes de heróis, clássicos, recentes, séries, animações, Marvel, DC, anti-heróis, vilões, heróis subestimados e equipes).
+- **Slides em tela cheia**: abertura, do último colocado até o 2º, uma tela de suspense e só então o nº 1. Nada antecipa as próximas posições.
+- **Navegação** pelos botões, pelas setas do teclado ou deslizando no celular. Cada posição tem endereço próprio (ex.: `/marvel#posicao-3`).
+- **Trailer em janela**, sem sair do site.
+- **Layout que se adapta à tela**: no computador o slide ocupa exatamente a altura da janela; no celular e no tablet em pé, a imagem fica em cima e o texto embaixo, com os controles fixos no rodapé.
+- **A família Rick**: links para o Garagerick, o Cozinherick e o portfólio.
 
-Além de um simples catálogo, o site também funciona como um **ranking pessoal**, mostrando os títulos em **ordem de preferência**, criando assim uma experiência única e personalizada.
+## Tecnologias
 
----
+- [Astro](https://astro.build/) gerando HTML estático (sem framework no navegador)
+- CSS puro com variáveis, grid, `color-mix()` e `@view-transition`
+- TypeScript nos poucos scripts de interação (menu, slides e trailer)
+- Imagens otimizadas automaticamente pelo Astro (WebP em vários tamanhos, com carregamento sob demanda)
+- Fontes Michroma (no estilo Eurostile Extended) e Sora, servidas pelo próprio site (Fontsource)
 
-## 🧩 Estrutura do Projeto
+## Como rodar
 
-O site é composto por múltiplas páginas, cada uma dedicada a um tema:
+Precisa do Node.js 22.23 ou mais recente.
 
-- 🎞️ `index.html` — Página inicial com introdução ao projeto e a sessão de filmes favoritos  
-- 🦸 `marvel.html` — Personagens favoritos do universo Marvel  
-- 🦇 `dc.html` — Personagens favoritos do universo DC Comics  
-- 🕶️ `anti-herois.html` — Anti-heróis favoritos e marcantes do cinema e das HQs  
-- 💥 `viloes.html` — Ranking dos maiores vilões dos HQs  
-- 🧊 `animacoes.html` — Ranking das animações favoritas  
-- 📺 `series.html` — Ranking das séries que marcaram época  
-- 🎬 `recentes.html` — Ranking do filmes e produções recentes  
-- 🕰️ `nostalgia.html` — Ranking dos filmes clássicos que despertam memórias  
-- 🧠 `herois-subestimados.html` — Ranking dos personagens que merecem mais reconhecimento  
-- ⚔️ `equipes.html` — Ranking dos times lendários do cinema e quadrinhos  
-
----
-
-## 💻 Tecnologias Utilizadas
-
-O projeto foi desenvolvido com foco em **simplicidade, performance e estética**.  
-As principais tecnologias utilizadas são:
-
-- **HTML5** — Estrutura e semântica das páginas  
-- **CSS3** — Estilização visual e layout responsivo  
-  - Arquivos: `app.css` e `grid.css`  
-- **JavaScript (ES6)** — Interatividade e efeitos dinâmicos  
-  - Arquivo: `app.js`  
-- **Imagens otimizadas** — Galeria rica com pôsteres, cenas e ícones  
-- **Design responsivo** — Adaptável para telas de diferentes tamanhos  
-
----
-
-## 🎨 Tema e Estilo
-
-O **Cinerick** combina **design moderno** com uma **atmosfera cinematográfica**.  
-A paleta de cores e o layout foram pensados para destacar as imagens e facilitar a navegação entre as categorias, proporcionando uma **experiência imersiva** para o usuário.
-
-Cada página é única, mas mantém uma identidade visual coerente, reforçando a ideia de um verdadeiro **universo de filmes**.
-
----
-
-## 🚀 Como Executar o Projeto
-
-1. Faça o download do repositório:
-   ```bash
-   git clone https://github.com/SEU-USUARIO/cinerick.git
-   ```
-
-2. Acesse a pasta do projeto:
-   ```bash
-   cd cinerick
-   ```
-
-3. Abra o arquivo principal:
-   ```bash
-   index.html
-   ```
-
-4. Navegue pelas páginas e aproveite o catálogo cinematográfico!
-
----
-
-## 📁 Estrutura de Pastas
-
-```
-cinerick/
-│
-├── index.html
-├── app.css
-├── grid.css
-├── app.js
-├── /images        → Galeria de pôsteres e imagens temáticas
-├── /animacoes.html
-├── /dc.html
-├── /marvel.html
-├── /series.html
-├── /viloes.html
-├── /nostalgia.html
-└── ... e outras páginas temáticas
+```bash
+npm install
+npm run dev       # abre em http://localhost:4321
+npm run build     # gera o site final na pasta dist/
+npm run preview   # serve a pasta dist/ para conferir
 ```
 
+## Como adicionar ou reordenar itens
+
+Todo o conteúdo fica em `src/data/rankings/`, um arquivo JSON por ranking. Não é preciso mexer em HTML.
+
+1. Coloque a imagem em `src/assets/img/` (de preferência paisagem, 16:9, até 2000 px de largura).
+2. Abra o JSON do ranking e adicione um item:
+
+```json
+{
+  "rank": 51,
+  "slug": "nome-do-filme",
+  "title": "Nome do Filme",
+  "image": "nome-do-filme.jpg",
+  "year": 2026,
+  "duration": "2h 10 min",
+  "genres": ["Ação", "Aventura"],
+  "rating": "14+",
+  "text": "Por que esse filme é importante para mim.",
+  "trailer": "https://www.youtube.com/watch?v=XXXXXXXXXXX"
+}
+```
+
+Para personagens e equipes, use `tags` (lista de características), `badge` (ex.: "Nível Ômega") e `moreUrl` (link da Wikipédia) no lugar de ano, duração e gênero.
+
+3. Para mudar a posição de alguém, troque só o número em `rank`. A ordem dos slides e a numeração se ajustam sozinhas.
+
+## Estrutura
+
+```
+src/
+├── data/rankings/     → um JSON por ranking (o conteúdo do site)
+├── assets/img/        → imagens originais (o Astro gera as versões otimizadas)
+├── components/        → Header, Footer, Slideshow, Salas, Familia, Icon
+├── layouts/Base.astro → <head>, SEO, Open Graph e estrutura comum
+├── pages/
+│   ├── index.astro            → home (Top 50 filmes)
+│   └── [cat].astro            → página de cada ranking (marvel.html, dc.html...)
+├── lib/data.ts        → leitura dos dados e funções auxiliares
+└── styles/global.css  → paleta, tipografia e estilos globais
+```
+
+Cada ranking tem `cover` (imagem do card da sala) e `introImage` (fundo do slide de abertura).
+
+Os endereços antigos (`marvel.html`, `series.html` etc.) continuam funcionando.
+
+## Deploy
+
+O `netlify.toml` já configura tudo: comando `npm run build`, pasta `dist` e Node 22.
+
 ---
 
-## 📸 Prévia Visual
+**Erick Silva**, desenvolvedor full-stack, Diadema (SP)
+[Portfólio](https://ericksilva.site/) · [LinkedIn](https://www.linkedin.com/in/ericklarssen/) · [GitHub](https://github.com/ErickLarssen/)
 
-> ![Prévia do site Cinerick](./images/cinerick.png)
-
----
-
-## 💡 Futuras Melhorias
-
-- [ ] Adicionar sistema de busca por título  
-- [ ] Criar modo escuro (dark mode)  
-- [ ] Implementar transições e animações em JavaScript  
-- [ ] Inserir novas categorias (diretores, trilhas sonoras, etc.)  
-
----
-
-## 👨‍🎨 Autor
-
-**Erick Silva**  
-🎥 Designer Gráfico, Animador e Programador Front-end  
-📍 Diadema - SP, Brasil  
-
-📸 [Instagram](https://instagram.com/elarssendesign)  
-💼 [Portfólio Profissional](https://ericksilva.site/)
-
----
-
-## 🏷️ Licença
-
-Este projeto é de uso pessoal e educativo.  
-Você pode explorá-lo, estudá-lo e se inspirar, mas lembre-se de dar os devidos créditos ao autor.
-
----
-
-> _"O cinema é uma arte que nos faz sentir mil vidas em uma só."_ 🎞️  
-> — Cinerick
+As imagens pertencem aos respectivos estúdios e detentores de direitos. Projeto pessoal, sem fins comerciais.

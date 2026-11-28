@@ -1,0 +1,154 @@
+{
+  "slug": "dc",
+  "legacyFile": "dc.html",
+  "order": 7,
+  "name": "Heróis da DC",
+  "headline": "Top 10: heróis da DC",
+  "group": "Personagens",
+  "kind": "personagem",
+  "cover": "dc-herois1.jpg",
+  "introImage": "dc.jpg",
+  "intro": "Prepare-se para adentrar o universo sombrio e lendário da DC Comics! Aqui estão os 10 heróis que marcaram minha trajetória como fã, ícones de coragem, sacrifício e justiça. Cada um desses personagens representa algo maior do que si mesmo, enfrentando dilemas humanos em mundos fantásticos. De Gotham a Metrópolis, esses heróis provaram que ser lendário vai além de superpoderes. Este é o meu top 10 pessoal, um tributo aos que me inspiraram a sonhar mais alto.",
+  "items": [
+    {
+      "rank": 1,
+      "slug": "batman",
+      "title": "Batman",
+      "image": "batman.jpg",
+      "tags": [
+        "Bruce Wayne",
+        "Gênio, Detetive, Estrategista",
+        "Liga da Justiça"
+      ],
+      "badge": "Morcego de Gotham",
+      "text": "O Batman é, e sempre será, o meu herói favorito. Gosto dele porque, mesmo sem superpoderes, ele enfrenta os maiores perigos com inteligência, estratégia e uma força de vontade inabalável. O que mais me toca nele não é a força ou os equipamentos, é a dor que ele carrega em silêncio e a maneira como transforma essa dor em propósito. Ele perdeu tudo quando era apenas uma criança, mas em vez de se afundar na escuridão, decidiu usá-la como aliada. Cada vez que vejo o símbolo do morcego, lembro que é possível ser forte mesmo quando tudo parece quebrado. Ele me lembra que até a escuridão pode ser usada pra proteger os outros, e com preparo, foco e convicção, qualquer um pode se tornar algo maior.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Batman"
+    },
+    {
+      "rank": 2,
+      "slug": "super-man",
+      "title": "Superman",
+      "image": "superman.jpg",
+      "tags": [
+        "Filho de Krypton \"Clark Kent\"",
+        "Força, voo e visão laser",
+        "Liga da Justiça"
+      ],
+      "badge": "S",
+      "text": "O Superman sempre foi, pra mim, o símbolo máximo de esperança. Gosto da forma como ele representa o melhor que podemos ser, mesmo não sendo humano. Ele poderia dominar o mundo com facilidade, mas escolhe protegê-lo com humildade, compaixão e justiça. É essa escolha, de fazer o bem mesmo tendo o poder absoluto, que me inspira. Ele me lembra que ser forte de verdade é ter coração, valores e a coragem de fazer o certo, mesmo quando é difícil.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Superman"
+    },
+    {
+      "rank": 3,
+      "slug": "flash",
+      "title": "Flash",
+      "image": "flash.webp",
+      "tags": [
+        "Barry Allen",
+        "Mais rápido que a luz",
+        "Liga da Justiça"
+      ],
+      "badge": "Multiverso",
+      "text": "O Flash sempre teve minha admiração não só pela velocidade, mas pelo coração. Gosto do Barry Allen porque, mesmo com todo o poder de mudar o tempo, ele continua sendo um cara simples, que valoriza as pessoas à sua volta. A forma como ele lida com perdas e responsabilidades, sem perder o bom humor, me inspira muito. Ele corre contra o tempo, literalmente, mas nunca esquece o que realmente importa: salvar vidas e proteger quem ama. Isso, pra mim, é ser um verdadeiro herói.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Flash_(DC_Comics)"
+    },
+    {
+      "rank": 4,
+      "slug": "aquaman",
+      "title": "Aquaman",
+      "image": "aquaman.jpg",
+      "tags": [
+        "Rei de Atlântida \"Arthur Curry\"",
+        "Respira debaixo d'água",
+        "Liga da Justiça"
+      ],
+      "badge": "Tridente de Poseidon",
+      "text": "Admiro Aquaman por ser um herói que vive entre dois mundos, o da superfície e o das profundezas. Gosto da dualidade dele: ao mesmo tempo em que é um guerreiro poderoso, também é um rei que luta por equilíbrio e responsabilidade, com muita irreverência. A conexão com o oceano, a imponência, e o senso de dever com seu povo me inspiram. Ele mostra que liderança não é sobre domínio, mas sobre proteger, unir e respeitar. E visualmente, ele é simplesmente imponente demais!",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Aquaman"
+    },
+    {
+      "rank": 5,
+      "slug": "cacador-de-marte",
+      "title": "Caçador de Marte",
+      "image": "cacador-de-marte.jpg",
+      "tags": [
+        "Nascido em Marte",
+        "Telepatia & Metamorfose",
+        "Liga da Justiça"
+      ],
+      "badge": "Vulnerável ao Fogo",
+      "text": "Sempre tive um carinho especial pelo Caçador de Marte, ele era o meu favorito na Liga da Justiça do SBT. Ele carrega uma solidão silenciosa que me emociona, por ser o último de sua espécie e ainda assim escolher proteger a humanidade. Gosto da sabedoria dele, da calma com que age, mesmo sendo um dos mais poderosos do universo. A história dele me faz refletir sobre empatia, identidade e pertencimento. J’onn não luta apenas com força, mas com mente e alma, e isso me faz admirá-lo profundamente..",
+      "moreUrl": "https://en.wikipedia.org/wiki/Martian_Manhunter"
+    },
+    {
+      "rank": 6,
+      "slug": "mulher-maravilha",
+      "title": "Mulher-Maravilha",
+      "image": "mulher-maravilha.jpg",
+      "tags": [
+        "Princesa Amazona \"Diana Prince\"",
+        "Força, coragem e compaixão",
+        "Liga da Justiça"
+      ],
+      "badge": "Laço da Verdade",
+      "text": "Gosto da Mulher-Maravilha porque ela representa a união perfeita entre força e compaixão. Gosto de como a Diana luta com coragem, mas também com sabedoria e empatia, ela não entra em batalha só com a espada, mas com o coração. A origem mitológica dela, o senso de justiça e a forma como ela defende o que acredita, mesmo sozinha, me fazem admirá-la demais. Ela é mais do que uma heroína… é um símbolo de esperança, equilíbrio e verdade.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Mulher-Maravilha"
+    },
+    {
+      "rank": 7,
+      "slug": "lanterna-verde",
+      "title": "Lanterna Verde",
+      "image": "lanterna-verde.jpg",
+      "tags": [
+        "Hal Jordan",
+        "Tropa dos Lanternas Verdes",
+        "Liga da Justiça"
+      ],
+      "badge": "Anel Energético",
+      "text": "O Hal Jordan sempre foi um dos meus heróis favoritos por causa da coragem dele, não só a de enfrentar inimigos poderosos, mas a de encarar seus próprios medos. A ideia de que a força da vontade é o que move seu poder sempre me inspirou. Ele é ousado, determinado e leal, mesmo quando o universo inteiro está contra ele. O anel pode escolher qualquer um, mas escolheu Hal por aquilo que ele carrega por dentro… e isso sempre me fez admirar ainda mais esse personagem.",
+      "moreUrl": "https://en.wikipedia.org/wiki/Hal_Jordan"
+    },
+    {
+      "rank": 8,
+      "slug": "cyborg",
+      "title": "Cyborg",
+      "image": "cyborg.jpg",
+      "tags": [
+        "Victor Stone",
+        "Parte homem, parte máquina",
+        "Liga da Justiça"
+      ],
+      "badge": "Alta tecnologia",
+      "text": "O Cyborg sempre me impactou porque ele representa a luta entre o que somos e o que nos tornamos. Gosto da forma como o Victor Stone aprendeu a aceitar suas partes humanas e tecnológicas, mostrando que nossas cicatrizes, internas ou externas, podem se transformar em força. Ele é inteligente, leal e extremamente poderoso, mas o que mais me inspira é a humanidade que ele preserva mesmo em meio a tanta tecnologia. É um herói que carrega dor, mas também esperança.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Cyborg_(DC_Comics)"
+    },
+    {
+      "rank": 9,
+      "slug": "shazam",
+      "title": "Shazam",
+      "image": "shazam.webp",
+      "tags": [
+        "Billy Batson",
+        "Poderes dos deuses",
+        "Liga da Justiça"
+      ],
+      "badge": "SHAZAM",
+      "text": "Gosto muito do Shazam porque ele representa a idéia de que qualquer um pode ser um herói, até mesmo uma criança comum. O contraste entre o espírito juvenil do Billy Batson e o poder grandioso que ele recebe cria momentos divertidos, mas também profundos. Me identifico com essa mistura de humor, coração e responsabilidade. Além disso, a mensagem de que a verdadeira força está na união e na família me toca de um jeito especial.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Capit%C3%A3o_Marvel_(DC_Comics)"
+    },
+    {
+      "rank": 10,
+      "slug": "arqueiro-verde",
+      "title": "Arqueiro Verde",
+      "image": "arqueiro-verde.jpg",
+      "tags": [
+        "Oliver Queen",
+        "Mestre arqueiro",
+        "Liga da Justiça"
+      ],
+      "badge": "Sem poderes",
+      "text": "Sempre admirei o Arqueiro Verde por ser um herói sem poderes, mas com uma força de vontade absurda. Gosto da forma como o Oliver Queen enfrenta o crime com inteligência, estratégia e um senso de justiça muito próprio. Ele tem uma trajetória de redenção que me inspira, caiu, errou, mas se reconstruiu com garra. Fora que o estilo dele, com arco e flecha, sempre me pareceu único e estiloso demais!",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Arqueiro_Verde"
+    }
+  ]
+}

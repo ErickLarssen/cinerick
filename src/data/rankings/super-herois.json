@@ -1,0 +1,172 @@
+{
+  "slug": "super-herois",
+  "legacyFile": "super-herois.html",
+  "order": 1,
+  "name": "Filmes de heróis",
+  "headline": "Filmes de heróis",
+  "group": "Filmes",
+  "kind": "obra",
+  "cover": "hero-movies.webp",
+  "introImage": "hero-movies.webp",
+  "intro": "Essa coleção representa meu top 10 definitivo de filmes de super-heróis, obras que me marcaram, emocionaram e me inspiraram a acreditar no poder da coragem e da justiça. Cada filme aqui traz não só cenas épicas, mas também valores que me acompanham na vida real. Dos uniformes aos sacrifícios, dos poderes às fraquezas humanas, esses heróis ocupam um lugar especial no meu coração cinéfilo.",
+  "items": [
+    {
+      "rank": 1,
+      "slug": "vingadores-ultimato",
+      "title": "Vingadores: Ultimato",
+      "image": "vingadores-ultimato.png",
+      "year": 2019,
+      "duration": "3h 1 min",
+      "genres": [
+        "Aventura"
+      ],
+      "rating": "12+",
+      "text": "É um filme que me fascina profundamente. Desde criança, sou apaixonado por filmes de heróis, que me transportam para um mundo fictício cheio de fantasia e emoções intensas. O enredo é incrível, o melhor dos blockbusters. É um verdadeiro alimento para minha dopamina!",
+      "trailer": "https://www.youtube.com/watch?v=qKm0hj7iSQk"
+    },
+    {
+      "rank": 2,
+      "slug": "homem-aranha-sem-volta-para-casa",
+      "title": "Homem-Aranha: Sem Volta para Casa",
+      "image": "homem-aranha.jpg",
+      "year": 2021,
+      "duration": "2h 28 min",
+      "genres": [
+        "Ficção científica",
+        "Aventura"
+      ],
+      "rating": "12+",
+      "text": "É um filme que mexeu comigo de várias formas. Sempre gostei de filmes de heróis desde criança, mas o saudosismo aqui é o ponto alto. Reunir personagens icônicos do passado, especialmente o Spider do Tobey Maguire, meu miranha favorito, foi emocionante!",
+      "trailer": "https://www.youtube.com/watch?v=bHzGeci_8wc"
+    },
+    {
+      "rank": 3,
+      "slug": "x-men-dias-de-um-futuro-esquecido",
+      "title": "X-Men: Dias de um Futuro Esquecido",
+      "image": "x-men.jpg",
+      "year": 2014,
+      "duration": "2h 12 min",
+      "genres": [
+        "Ficção científica",
+        "Ação"
+      ],
+      "rating": "12+",
+      "text": "É um dos meus filmes favoritos de super-heróis, um gênero que sempre me fascinou e me conecta com minha infância. Com um dos melhores roteiros da franquia, o filme combina ação intensa e saudosismo, criando uma experiência épica e inesquecível.",
+      "trailer": "https://www.youtube.com/watch?v=7uK4Cs8x1ms"
+    },
+    {
+      "rank": 4,
+      "slug": "batman-o-cavaleiro-das-trevas-ressurge",
+      "title": "Batman: O Cavaleiro das Trevas Ressurge",
+      "image": "ba-tman.jpg",
+      "year": 2012,
+      "duration": "2h 44 min",
+      "genres": [
+        "Ação",
+        "Thriller"
+      ],
+      "rating": "12+",
+      "text": "O melhor roteiro para um filme de herói, é impecável, e a forma como o Batman se supera e retorna triunfante é simplesmente apoteótica. Como fã do Batman, esse filme é único, com uma conclusão épica para a trilogia.",
+      "trailer": "https://www.youtube.com/watch?v=q8ncjHylG6c"
+    },
+    {
+      "rank": 5,
+      "slug": "aquaman",
+      "title": "Aquaman",
+      "image": "aquaman.jpg",
+      "year": 2018,
+      "duration": "2h 23 min",
+      "genres": [
+        "Ação",
+        "Aventura"
+      ],
+      "rating": "12+",
+      "text": "Eu sou completamente fascinado por Aquaman. O filme tem tudo o que um ótimo filme de herói precisa: uma história envolvente, efeitos visuais incríveis e uma imersão total no mundo subaquático.",
+      "trailer": "https://www.youtube.com/watch?v=90bG43JcwRE"
+    },
+    {
+      "rank": 6,
+      "slug": "the-batman",
+      "title": "The Batman",
+      "image": "the-batman.jpg",
+      "year": 2022,
+      "duration": "2h 56 min",
+      "genres": [
+        "Ficção científica"
+      ],
+      "rating": "14+",
+      "text": "É um filme incrível que mostra o início do Cavaleiro das Trevas em uma Gotham deslumbrante e sombria. O filme me prende pela atmosfera tensa e pelos personagens icônicos, como o Charada e a Mulher-Gato. O Batman, mais sombrio e sanguinário, é fascinante, trazendo uma nova perspectiva ao herói.",
+      "trailer": "https://www.youtube.com/watch?v=mqqft2x_Aa4"
+    },
+    {
+      "rank": 7,
+      "slug": "os-incriveis",
+      "title": "Os Incríveis",
+      "image": "os-incriveis.jpg",
+      "year": 2004,
+      "duration": "1h 55 min",
+      "genres": [
+        "Ficção científica"
+      ],
+      "rating": "Livre",
+      "text": "Os Incríveis sempre foi uma das animações que mais me empolgaram. Gosto da forma como mistura ação, humor e emoção com a dinâmica de uma família de super-heróis. Cada personagem tem sua personalidade marcante, e adoro ver como enfrentam juntos os desafios, tanto do mundo quanto do cotidiano. A ideia de tratar superpoderes com um toque tão humano me fascina — é divertida, estilosa e cheia de coração.",
+      "trailer": "https://www.youtube.com/watch?v=iqKEnKRDkds"
+    },
+    {
+      "rank": 8,
+      "slug": "superman",
+      "title": "Superman",
+      "image": "superman-legacy.jpg",
+      "year": 2025,
+      "duration": "2h 9 min",
+      "genres": [
+        "Ficção científica"
+      ],
+      "rating": "14+",
+      "text": "Superman me agradou com sua nova energia. A interpretação do David Corenswet traz um herói carismático, vulnerável e cheio de humanidade. Curti a proposta de explorar temas atuais como identidade, imigrantes e responsabilidade global, com humor e esperança — resgatando o espírito clássico do Superman. É um sopro de otimismo que redefiniu esse símbolo lendário.",
+      "trailer": "https://www.youtube.com/watch?v=6HsfXtgcAE4"
+    },
+    {
+      "rank": 9,
+      "slug": "hancock",
+      "title": "Hancock",
+      "image": "hancock.jpg",
+      "year": 2008,
+      "duration": "1h 32 min",
+      "genres": [
+        "Ficção científica"
+      ],
+      "rating": "12+",
+      "text": "Hancock me marcou por ser um filme de super-herói fora do padrão. Gosto do jeito como ele mostra um herói falho, solitário e autodestrutivo, mas que aos poucos vai se redescobrindo. A ideia de um super-herói problemático, com atitudes questionáveis, mas ainda com potencial para fazer o bem, me agrada muito. É uma história sobre redenção, humanidade e o quanto podemos mudar quando somos ajudados por alguém.",
+      "trailer": "https://www.youtube.com/watch?v=KS5E8r82l2g"
+    },
+    {
+      "rank": 10,
+      "slug": "capitao-america-guerra-civil",
+      "title": "Capitão América: Guerra Civil",
+      "image": "capitao-america-guerra-civil.jpg",
+      "year": 2016,
+      "duration": "2h 27 min",
+      "genres": [
+        "Ficção científica"
+      ],
+      "rating": "12+",
+      "text": "Capitão América: Guerra Civil é um dos filmes de super-herói que mais me fez refletir. Gosto porque vai além da ação e coloca em pauta dilemas morais, escolhas difíceis e conflitos entre aliados. Ver heróis que admiro lutando entre si por convicções tão fortes me marcou. A divisão entre o Capitão e o Homem de Ferro me fez pensar sobre responsabilidade, liberdade e até onde vai o certo em um mundo cheio de zonas cinzentas.",
+      "trailer": "https://www.youtube.com/watch?v=FRLYZn5PGuA"
+    },
+    {
+      "rank": 11,
+      "slug": "homem-aranha",
+      "title": "Homem-Aranha",
+      "image": "homem-aranha-2002.jpg",
+      "year": 2002,
+      "duration": "2h 1 min",
+      "genres": [
+        "Ficção científica"
+      ],
+      "rating": "Livre",
+      "text": "O Homem-Aranha de 2002 tem um lugar especial no meu coração. Foi o primeiro filme que vi no cinema, com apenas 6 anos, e nunca vou esquecer a sensação de ver o herói balançando entre os prédios pela primeira vez. Gosto da história simples, mas poderosa, e da jornada do Peter Parker interpretado por Tobey Maguire. É puro sentimento, nostalgia e o início da meu apreço por filmes de super-herói.",
+      "trailer": "https://www.youtube.com/watch?v=GrGfIHBIVL4"
+    }
+  ]
+}

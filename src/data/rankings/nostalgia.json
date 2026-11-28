@@ -1,0 +1,158 @@
+{
+  "slug": "nostalgia",
+  "legacyFile": "nostalgia.html",
+  "order": 2,
+  "name": "Clássicos dos anos 80 e 90",
+  "headline": "Clássicos 80 & 90",
+  "group": "Filmes",
+  "kind": "obra",
+  "cover": "nostalgia.jpg",
+  "introImage": "nostalgia.jpg",
+  "intro": "Essa é minha homenagem a uma era que moldou meu amor pelo cinema. Filmes dos anos 80 e 90 que me marcaram com histórias incríveis, trilhas inesquecíveis e personagens icônicos. Cada título aqui carrega uma dose de nostalgia e impacto, daqueles que a gente assiste mil vezes e nunca enjoa. Se você também sente saudade dessa época, prepare-se para uma viagem no tempo, direto para o melhor do entretenimento raiz.",
+  "items": [
+    {
+      "rank": 1,
+      "slug": "jurassic-park-world-franquia",
+      "title": "Jurassic Park / Jurassic World (franquia)",
+      "image": "jurassic-park.jpg",
+      "year": 1993,
+      "duration": "2h 7 min",
+      "genres": [
+        "Aventura",
+        "Ficção científica"
+      ],
+      "rating": "Livre",
+      "text": "A franquia Jurassic Park/World é uma das minhas favoritas porque une nostalgia, uma trilha sonora icônica e a sensação de viver no mundo dos dinossauros.",
+      "trailer": "https://www.youtube.com/watch?v=QWBKEmWWL38"
+    },
+    {
+      "rank": 2,
+      "slug": "de-volta-para-o-futuro-franquia",
+      "title": "De Volta para o Futuro (franquia)",
+      "image": "de-volta-para-o-futuro.jpg",
+      "year": 1985,
+      "duration": "1h 56 min",
+      "genres": [
+        "Ficção científica",
+        "Aventura"
+      ],
+      "rating": "Livre",
+      "text": "De Volta Para o Futuro é meu top 1 dos filmes dos anos 80 e 90. Gosto de tudo: da criatividade com as viagens no tempo, do carisma do Marty e da genialidade do Doc Brown. A trilha sonora, os diálogos e o clima retrô me transportam direto pra uma época mágica. É uma saga divertida, inteligente e cheia de personalidade, que marcou minha vida e ainda me faz sonhar com o impossível toda vez que assisto.",
+      "trailer": "https://www.youtube.com/watch?v=qKm0hj7iSQk"
+    },
+    {
+      "rank": 3,
+      "slug": "a-lista-de-schindler",
+      "title": "A Lista de Schindler",
+      "image": "a-lista-de-schindler.jpg",
+      "year": 1993,
+      "duration": "3h 15 min",
+      "genres": [
+        "Drama"
+      ],
+      "rating": "14+",
+      "text": "Suits é muito mais que uma série sobre advogados corporativos, é uma série de vivências. Gosto de como cada caso legal revela muito mais do que leis, trazendo aprendizados e dilemas humanos. Através das batalhas jurídicas, a série fala sobre amizade, lealdade e ensinamentos valiosos da vida. A sinergia entre os dois protagonistas é incrível, Harvey e Mike, mas destaco especialmente Harvey Specter, um advogado genial que admiro pela inteligência.",
+      "trailer": "https://www.youtube.com/watch?v=B1OL4ZQf70c"
+    },
+    {
+      "rank": 4,
+      "slug": "twister",
+      "title": "Twister",
+      "image": "twister.jpg",
+      "year": 1996,
+      "duration": "1h 53 min",
+      "genres": [
+        "Ficção científica",
+        "Aventura"
+      ],
+      "rating": "Livre",
+      "text": "Ruptura me conquistou pela ideia criativa e única de romper e separar memórias, que é o tema central da série. Esse tema me traz reflexões profundas em dilemas morais. Também gosto da estética corporativa da série, o ar constante de mistério, pelo comportamento \"robótico\" e misterioso dos chefes da Lumon e os protagonistas envolventes, cujas vidas nos prendem e nos fazem torcer a cada episódio. É uma trama com tamanha originalidade. E a primeira temporada, pra mim, é simplesmente a melhor primeira temporada que já vi em qualquer série.",
+      "trailer": "https://www.youtube.com/watch?v=EFjc_qHrnsQ"
+    },
+    {
+      "rank": 5,
+      "slug": "e-tempo-de-matar",
+      "title": "É Tempo de Matar",
+      "image": "e-tempo-de-matar.jpg",
+      "year": 1996,
+      "duration": "2h 29 min",
+      "genres": [
+        "Drama"
+      ],
+      "rating": "16+",
+      "text": "Peaky Blinders é uma série apoteótica. Sempre gostei de histórias sobre grandes famílias, suas hierarquias e negócios — e essa série faz isso de forma única. O que normalmente seria visto com maus olhos, como crimes e ilegalidades, aqui ganha um olhar de admiração, muito por causa do brilhante Thomas Shelby, um protagonista complexo, ambíguo e genial, vivido pelo meu ator favorito, Cillian Murphy. Gosto também de como a série trata as relações familiares com profundidade e emoção.",
+      "trailer": "https://www.youtube.com/watch?v=oVzVdvGIC7U"
+    },
+    {
+      "rank": 6,
+      "slug": "mib-homens-de-preto",
+      "title": "MIB: Homens de Preto",
+      "image": "mib.jpg",
+      "year": 1997,
+      "duration": "3 Temporadas",
+      "genres": [
+        "Ficção científica",
+        "Aventura"
+      ],
+      "rating": "Livre",
+      "text": "Vikings: Valhalla me surpreendeu demais. Gosto de como a série deu continuidade à história de Vikings de forma épica, com protagonistas tão envolventes quanto os da série original. A construção dos personagens, a ambientação e os conflitos me prenderam completamente. E a segunda temporada, pra mim, é simplesmente a melhor segunda temporada que já vi em qualquer série.",
+      "trailer": "https://www.youtube.com/watch?v=nHMQBg6Zduc&t=27s"
+    },
+    {
+      "rank": 7,
+      "slug": "matrix",
+      "title": "Matrix",
+      "image": "matrix.jpg",
+      "year": 1999,
+      "duration": "2h 16 min",
+      "genres": [
+        "Ficção científica"
+      ],
+      "rating": "14+",
+      "text": "Matéria Escura me fascina por mergulhar em teorias de física quântica e multiverso. Gosto das infinitas possibilidades que esses temas abrem, e de como a série consegue transformar conceitos tão complexos em uma trama envolvente, com personagens que carregam peso emocional e escolhas profundas. É ciência, emoção e mistério em perfeita harmonia.",
+      "trailer": "https://www.youtube.com/watch?v=v_D9kHy3afM&t=25s"
+    },
+    {
+      "rank": 8,
+      "slug": "jumanji",
+      "title": "Jumanji",
+      "image": "jumanji.jpg",
+      "year": 1995,
+      "duration": "1h 44 min",
+      "genres": [
+        "Aventura"
+      ],
+      "rating": "16+",
+      "text": "Round 6 me chamou atenção pela ideia única e perturbadora dos jogos. Apesar de sangrentos e trágicos, são diferentes de tudo que já vi. Gosto do contraste entre a brutalidade das provas e a forma misteriosa, silenciosa e absurdamente organizada com que tudo acontece — em plena sociedade moderna e civilizada. É impactante, desconfortável e impossível de ignorar.",
+      "trailer": "https://www.youtube.com/watch?v=Ncra_hUVtMM"
+    },
+    {
+      "rank": 9,
+      "slug": "space-jam",
+      "title": "Space Jam",
+      "image": "space-jam.jpg",
+      "year": 1996,
+      "duration": "1h 28 min",
+      "genres": [
+        "Fantasia"
+      ],
+      "rating": "Livre",
+      "text": "Reacher me agrada pelo protagonista intenso e autêntico. Gosto desse clássico anti-herói de métodos questionáveis, humor ácido e personalidade desafiadora, mas com um forte senso de justiça. Ele enfrenta o sistema, protege os fracos e age quando ninguém mais tem coragem. É um verdadeiro farol de justiça em um mundo muitas vezes corrompido.",
+      "trailer": "https://www.youtube.com/watch?v=BPeKW29kJT8"
+    },
+    {
+      "rank": 10,
+      "slug": "independence-day",
+      "title": "Independence Day",
+      "image": "independance-day.jpg",
+      "year": 1996,
+      "duration": "2h 25 min",
+      "genres": [
+        "Ficção científica"
+      ],
+      "rating": "12+",
+      "text": "Casa de Davi é especial pra mim. Além de retratar uma das histórias mais famosas e inspiradoras da Bíblia, ela me conecta com minha fé e devoção a Deus. A jornada de Davi, repleta de desafios, escolhas e propósito, me emociona e fortalece. Gosto de como a série revela a construção messiânica do cristianismo, com profundidade espiritual e significado eterno.",
+      "trailer": "https://www.youtube.com/watch?v=GrGfIHBIVL4"
+    }
+  ]
+}

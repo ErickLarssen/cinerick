@@ -1,0 +1,154 @@
+{
+  "slug": "marvel",
+  "legacyFile": "marvel.html",
+  "order": 6,
+  "name": "Heróis da Marvel",
+  "headline": "Top 10: heróis da Marvel",
+  "group": "Personagens",
+  "kind": "personagem",
+  "cover": "marvel-herois1.jpg",
+  "introImage": "marvel.jpg",
+  "intro": "Bem-vindo(a) ao universo vibrante da Marvel! Aqui estão os 10 heróis que mais me marcaram nessa trajetória entre multiversos, batalhas épicas e sacrifícios inesquecíveis. Cada um carrega histórias de superação, humanidade e força interior. Não é só sobre poderes, é sobre escolhas, perdas e legados. Este top 10 é uma homenagem pessoal aos personagens que me fizeram rir e acreditar que até os mais imperfeitos podem ser extraordinários. Excelsior!",
+  "items": [
+    {
+      "rank": 1,
+      "slug": "homem-aranha",
+      "title": "Homem-Aranha",
+      "image": "homem-aranha-mcu.jpg",
+      "tags": [
+        "Peter Parker",
+        "Sentido-aranha",
+        "Vingadores"
+      ],
+      "badge": "Responsabilidade",
+      "text": "Homem-Aranha sempre foi meu herói favorito da Marvel porque ele representa a luta diária, a responsabilidade e a esperança que todos carregamos dentro de nós. Peter Parker é alguém que enfrenta desafios gigantes, mas nunca perde a humanidade e a vontade de fazer o que é certo, mesmo quando o mundo parece pesado demais. Eu me identifico com sua coragem para continuar, apesar das dificuldades, e admiro como ele mostra que herói não é só quem tem poderes, mas quem age com coração e propósito. Para mim, o Homem-Aranha é a inspiração de que, com grande poder, vem grande responsabilidade, e que todos podemos fazer a diferença.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Homem-Aranha"
+    },
+    {
+      "rank": 2,
+      "slug": "homem-de-ferro",
+      "title": "Homem de Ferro",
+      "image": "homem-de-ferro.jpg",
+      "tags": [
+        "Gênio, Bilionário",
+        "Armadura Tecnológica",
+        "Vingadores"
+      ],
+      "badge": "Reator ARC",
+      "text": "Homem de Ferro sempre me inspirou pela combinação de inteligência brilhante e humanidade imperfeita. Tony Stark é o exemplo de como até os mais poderosos carregam suas próprias batalhas internas. Eu admiro sua criatividade, sua coragem de enfrentar seus erros e sua determinação em proteger o mundo, mesmo quando isso custa caro. Para mim, ele representa que ser herói não é só sobre força física, mas sobre evoluir, aprender com as falhas e nunca perder o desejo de fazer a diferença.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Homem_de_Ferro"
+    },
+    {
+      "rank": 3,
+      "slug": "thor",
+      "title": "Thor",
+      "image": "thor.jpg",
+      "tags": [
+        "Thor Odinsson",
+        "Deus do Trovão",
+        "Vingadores"
+      ],
+      "badge": "Imortal",
+      "text": "Thor é um dos meus heróis favoritos porque representa a força que vem da humildade e da superação. Ele não é apenas o deus do trovão, mas alguém que aprendeu a ser digno e responsável, enfrentando seus próprios erros e limitações. Gosto de como ele equilibra seu poder imenso com momentos de humanidade, humor e coração. Para mim, Thor é uma inspiração para nunca desistir, mesmo quando tudo parece perdido, e para encontrar a verdadeira força dentro de si mesmo.",
+      "moreUrl": "https://en.wikipedia.org/wiki/Thor_(Marvel_Comics)"
+    },
+    {
+      "rank": 4,
+      "slug": "hulk",
+      "title": "Hulk",
+      "image": "hulk.jpg",
+      "tags": [
+        "Dr. Bruce Banner",
+        "Força Ilimitada",
+        "Vingadores"
+      ],
+      "badge": "Incontrolável",
+      "text": "O Hulk sempre me fascinou porque é a personificação da luta interna entre controle e fúria. Eu me identifico com essa dualidade, a necessidade de manter a razão, mas também aceitar e liberar as emoções mais intensas. Admiro a força incomparável que ele tem, mas o que realmente me toca é a vulnerabilidade por trás do monstro. O Hulk me lembra que todos temos batalhas internas e que ser forte não significa nunca sentir medo ou dor, mas sim aprender a conviver com eles e seguir em frente.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Hulk"
+    },
+    {
+      "rank": 5,
+      "slug": "ciclope",
+      "title": "Ciclope",
+      "image": "ciclope.jpg",
+      "tags": [
+        "Scott Summers",
+        "Raio óptico",
+        "X-Men"
+      ],
+      "badge": "Mutante Nível Alfa",
+      "text": "O Ciclope sempre me chamou atenção pela sua força silenciosa e seu senso de responsabilidade como líder dos X-Men. Gosto dele porque mesmo diante das maiores pressões, ele mantém o foco em proteger aqueles que ama e lutar por um mundo melhor. Sua luta interna entre seguir ordens, proteger seus amigos e ser fiel a si mesmo me faz pensar em como liderança exige sacrifícios e coragem. Para mim, o Ciclope representa o peso do dever e a perseverança para fazer o que é certo, mesmo quando o caminho é difícil e solitário.",
+      "moreUrl": "https://en.wikipedia.org/wiki/Cyclops_(Marvel_Comics)"
+    },
+    {
+      "rank": 6,
+      "slug": "pantera-negra",
+      "title": "Pantera Negra",
+      "image": "pantera-negra.png",
+      "tags": [
+        "Rei de Wakanda",
+        "Superforça e agilidade",
+        "Vingadores"
+      ],
+      "badge": "Vibranium",
+      "text": "Pantera Negra sempre foi um dos meus heróis favoritos porque representa a força da cultura, da identidade e da liderança verdadeira. O T’Challa é mais do que um rei ou um guerreiro, ele é um símbolo de resistência, de orgulho e de compromisso com seu povo. Gosto da forma como ele equilibra poder com sabedoria, e como sua história me lembra da importância de honrar nossas raízes e lutar pelo que acreditamos, mesmo quando o mundo está contra nós. Ele me inspira a ser forte e justo, dentro e fora das batalhas.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Pantera_Negra_(Marvel_Comics)"
+    },
+    {
+      "rank": 7,
+      "slug": "capitao-america",
+      "title": "Capitão América",
+      "image": "capitao-america.jpg",
+      "tags": [
+        "Steve Rogers",
+        "Soro do Super Soldado",
+        "Vingadores"
+      ],
+      "badge": "Herói Clássico",
+      "text": "O Capitão América é o símbolo do que eu mais admiro em um herói: integridade, coragem e um coração que nunca desiste, mesmo quando tudo parece perdido. Ele representa a luta por justiça, não apenas com força, mas com princípios e empatia. O que mais me inspira nele é como ele mantém sua humanidade e valores inabaláveis, mesmo diante das maiores adversidades. Para mim, o Capitão é a prova viva de que o verdadeiro poder vem de fazer o que é certo, não importa o custo.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Capit%C3%A3o_Am%C3%A9rica"
+    },
+    {
+      "rank": 8,
+      "slug": "patriota-de-ferro",
+      "title": "Patriota de Ferro",
+      "image": "patriota-de-ferro.jpg",
+      "tags": [
+        "James \"Rhodey\" Rhodes",
+        "Armadura de combate",
+        "Vingadores"
+      ],
+      "badge": "Tecnologia Stark",
+      "text": "O Patriota de Ferro é um exemplo para mim de coragem e lealdade inabaláveis. Ele não precisa ser o centro das atenções para ser um verdadeiro herói, sua força está no compromisso com seus valores e com aqueles que ama. Admiro o jeito como ele luta lado a lado com seus amigos, sempre firme, mesmo nos momentos mais difíceis. Ele me lembra que heróis vêm de todos os lugares, e que a verdadeira força está em nunca desistir, em ser o apoio silencioso que faz toda a diferença.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Patriota_de_Ferro"
+    },
+    {
+      "rank": 9,
+      "slug": "visao",
+      "title": "Visão",
+      "image": "visao.jpg",
+      "tags": [
+        "Android Sintozóide",
+        "Energia Solar",
+        "Vingadores"
+      ],
+      "badge": "Nível Omega",
+      "text": "O Visão sempre me impressionou pela sua busca por humanidade e sentido, mesmo sendo uma criação artificial. Gosto dele porque representa o desejo de entender o que é ser humano, sentir, amar, errar e aprender. É um herói que carrega uma sabedoria serena, mas também enfrenta dilemas emocionais profundos, mostrando que até a lógica precisa do coração. A história dele me toca porque me lembra que, no fim das contas, o que nos define não são nossos genes ou nossa origem, mas a capacidade de amar e escolher o que é certo.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Vis%C3%A3o_(Marvel_Comics)"
+    },
+    {
+      "rank": 10,
+      "slug": "feiticeira-escarlate",
+      "title": "Feiticeira Escarlate",
+      "image": "wanda-maximoff.jpg",
+      "tags": [
+        "Feitiçaria do Caos",
+        "Telepatia e Manipulação Mental",
+        "Vingadores"
+      ],
+      "badge": "Nível Ômega",
+      "text": "A Feiticeira Escarlate me toca de uma forma diferente. Gosto dela porque é uma das personagens mais humanas, mesmo com poderes quase ilimitados. Ela carrega uma dor imensa, perdas que a moldaram profundamente, e mesmo assim, continua lutando entre o certo e o errado, entre o amor e o caos. Me identifico com esse conflito interno, com essa busca por equilíbrio mesmo quando tudo parece desmoronar. A Wanda mostra que ser forte também é aceitar as cicatrizes, e que até no meio da dor, ainda existe beleza, sensibilidade e redenção.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Feiticeira_Escarlate"
+    }
+  ]
+}

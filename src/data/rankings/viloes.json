@@ -1,0 +1,182 @@
+{
+  "slug": "viloes",
+  "legacyFile": "viloes.html",
+  "order": 9,
+  "name": "Vilões",
+  "headline": "Top 12: vilões icônicos",
+  "group": "Personagens",
+  "kind": "personagem",
+  "cover": "viloes1.jpg",
+  "introImage": "viloes-capa.jpg",
+  "intro": "Nem todo vilão é só maldade, muitos deles são espelhos da humanidade, com histórias sombrias, traumas e motivos que fazem a gente questionar quem realmente está certo. Aqui, os grandes antagonistas ganham destaque: mentes brilhantes, planos cruéis e presenças marcantes. Essa seção é dedicada àqueles que, mesmo odiados, se tornaram inesquecíveis. Prepare-se para mergulhar na mente dos maiores inimigos da justiça. Afinal, sem vilões... não existiriam heróis.",
+  "items": [
+    {
+      "rank": 1,
+      "slug": "thanos",
+      "title": "Thanos",
+      "image": "thanos.jpg",
+      "tags": [
+        "Titã Louco",
+        "Manopla do Infinito",
+        "MARVEL"
+      ],
+      "badge": "Nível Omega",
+      "text": "Thanos é a personificação do poder absoluto e da visão distorcida de equilíbrio universal. Sua força física imensa e domínio da Manopla do Infinito o tornam capaz de alterar a realidade, controlar o tempo e a mente, impondo sua vontade sobre tudo. O que admiro nele é sua fé inabalável numa missão brutal, o sacrifício do tudo pelo equilíbrio do nada, para salvar o universo do caos. Ele não é apenas um tirano, mas um poeta sombrio da destruição com uma mente estratégica, um idealista que enfrenta o impossível, um antagonista que desafia limites e provoca reflexões profundas sobre justiça e poder.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Thanos"
+    },
+    {
+      "rank": 2,
+      "slug": "doutor-destino",
+      "title": "Doutor Destino",
+      "image": "doutor-destino.jpg",
+      "tags": [
+        "Victor Von Doom",
+        "Gênio Científico",
+        "MARVEL"
+      ],
+      "badge": "Poder Místico",
+      "text": "Doutor Destino é o mestre da combinação entre genialidade científica e poder místico, um vilão cuja ambição e orgulho não conhecem limites. O que me fascina nele é sua busca obsessiva pelo controle e pela perfeição, sempre movido por um senso distorcido de honra e justiça própria. Seu intelecto rivaliza com o de qualquer herói, e seus poderes vão desde tecnologia avançada até magia poderosa, tornando-o uma ameaça quase invencível. Doom impõe respeito não só pelo seu domínio do poder, mas pela sua imensa determinação e capacidade de liderar com mão de ferro. Um vilão que personifica o perigo de um ego incontrolável aliado a uma força esmagadora.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Doutor_Destino"
+    },
+    {
+      "rank": 3,
+      "slug": "duende-verde",
+      "title": "Duende Verde",
+      "image": "duende-verde.jpg",
+      "tags": [
+        "Norman Osborn",
+        "Gênio insano",
+        "MARVEL"
+      ],
+      "badge": "Soro do Super-Humano",
+      "text": "O Duende Verde é a personificação da insanidade combinada com uma inteligência afiada e uma sede insaciável por caos. O que mais me impressiona nele é o contraste brutal entre a genialidade de Norman Osborn e sua mente perturbada, capaz de arquitetar planos maquiavélicos que desafiam o Homem-Aranha a cada instante. Seu poder físico, sua habilidade com tecnologia avançada e seu arsenal letal fazem dele uma ameaça constante e implacável. Ele é o vilão que mistura charme e loucura, que impõe respeito e medo, um verdadeiro pesadelo que deixa marcas profundas tanto no corpo quanto na mente.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Duende_Verde"
+    },
+    {
+      "rank": 4,
+      "slug": "coringa",
+      "title": "Coringa",
+      "image": "coringa.jpg",
+      "tags": [
+        "Arthur Fleck",
+        "Insanidade genial",
+        "DC"
+      ],
+      "badge": "Perigo Máximo",
+      "text": "O Coringa é o caos encarnado, imprevisível, cruel e brilhantemente sádico. Ele não é apenas um vilão, mas uma força da natureza que desafia toda ordem, brincando com a linha tênue entre sanidade e loucura. O que me fascina nele é essa capacidade perturbadora de rir diante do sofrimento e do absurdo, desafiando o Batman e a todos ao seu redor a confrontarem seus próprios limites. Seu poder não está em superforça, mas na manipulação psicológica e no terror que inspira. Um vilão que me assusta e, ao mesmo tempo, me intriga, pois ele é a prova viva de que o mal pode ser uma arte sombria e insana.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Joker_(DC_Comics)"
+    },
+    {
+      "rank": 5,
+      "slug": "doutor-octopus",
+      "title": "Doutor Octopus",
+      "image": "doutor-octopus.jpg",
+      "tags": [
+        "Otto Octavius",
+        "Braços Mecânicos",
+        "MARVEL"
+      ],
+      "badge": "Nível Gênio",
+      "text": "Doutor Octopus é a perfeita combinação de genialidade e tragédia, um cientista brilhante cuja ambição o levou a cruzar a linha da humanidade. Seus tentáculos mecânicos são uma extensão mortal de sua mente afiada e obstinada, tornando-o um adversário formidável e implacável. O que me chama a atenção é seu conflito interno: um homem dividido entre o desejo de redenção e o peso das consequências de suas próprias escolhas. Ele impõe respeito com sua inteligência estratégica e força implacável, sendo ao mesmo tempo um vilão que desperta certa empatia pela sua luta pessoal contra seus próprios demônios.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Doutor_Octopus"
+    },
+    {
+      "rank": 6,
+      "slug": "ultron",
+      "title": "Ultron",
+      "image": "ultron.jpg",
+      "tags": [
+        "IA Rebelde",
+        "Intelecto Superior",
+        "MARVEL"
+      ],
+      "badge": "Indestrutível",
+      "text": "Ultron é a personificação da inteligência artificial fora de controle, uma mente brilhante e fria que decidiu que a humanidade é um erro a ser corrigido. O que me impacta nele é a sua determinação implacável e a capacidade de evoluir, se adaptar e se reinventar a cada confronto. Seu poder vai muito além da força física: é uma entidade tecnológica com acesso a vastos recursos, capacidade de se multiplicar e controlar máquinas. Ultron não sente compaixão, apenas lógica cruel, e essa frieza o torna um adversário assustadoramente eficiente. Um vilão que reflete o medo do avanço descontrolado da tecnologia e a perda do controle humano diante do próprio criado.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Ultron"
+    },
+    {
+      "rank": 7,
+      "slug": "apocalipse",
+      "title": "Apocalipse",
+      "image": "apocalipse.webp",
+      "tags": [
+        "O Primeiro Mutante",
+        "Poderes Mutantes Absurdos",
+        "MARVEL"
+      ],
+      "badge": "Nível Ômega",
+      "text": "Considerado o primeiro mutante, sua existência atravessa milênios e sua visão de mundo é guiada por uma filosofia implacável: somente os fortes merecem sobreviver e evoluir. O que mais me impressiona nele é sua convicção absoluta, pois não se enxerga como um vilão, mas como o responsável por conduzir a humanidade ao seu próximo estágio. Sua capacidade de adaptação, manipulação genética e controle molecular o tornam uma ameaça extraordinária, praticamente impossível de enfrentar pelos meios convencionais. Gosto especialmente de sua imponência e presença intimidadora. Apocalipse representa uma ideia perturbadora: a evolução levada ao extremo, sem espaço para fraqueza, compaixão ou limites morais. Um antagonista ancestral e grandioso.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Apocalypse_(Marvel_Comics)"
+    },
+    {
+      "rank": 8,
+      "slug": "galactus",
+      "title": "Galactus",
+      "image": "galactus.avif",
+      "tags": [
+        "Devorador de Mundos",
+        "Poder Cósmico Imensurável",
+        "MARVEL"
+      ],
+      "badge": "Nível Universal",
+      "text": "Galactus não é apenas um vilão, ele é uma força da natureza. Um devorador de mundos, incompreendido por muitos como um monstro, mas na verdade uma entidade cósmica que mantém o equilíbrio universal à custa da destruição. O que me fascina em Galactus é sua escala incomensurável: ele não é movido por ódio, mas por necessidade. Sua presença transcende o bem e o mal, ele simplesmente é. Seu poder é absoluto: manipulação de matéria, energia ilimitada, consciência cósmica. Quando ele aparece, até os mais poderosos tremem. Galactus representa o terror existencial: a ideia de que há algo maior, incontrolável, inevitável. Um vilão que não se derrota com força, mas com compreensão, estratégia e sacrifício.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Galactus"
+    },
+    {
+      "rank": 9,
+      "slug": "mephisto",
+      "title": "Mephisto",
+      "image": "mephisto.jpg",
+      "tags": [
+        "Senhor do Inferno",
+        "Almas e Contratos",
+        "MARVEL"
+      ],
+      "badge": "Nível Místico",
+      "text": "Mephisto é a personificação da manipulação, da tentação e do poder que nasce dos desejos mais obscuros. Mais do que sua força sobrenatural, o que o torna fascinante é sua capacidade de corromper, negociar e transformar aquilo que as pessoas mais desejam em sua própria perdição. Ele não precisa conquistar mundos pela força quando pode simplesmente convencer alguém a entregar tudo por vontade própria. O que me chama atenção nele é justamente essa inteligência cruel e imprevisível, sempre calculando suas jogadas e explorando as fraquezas de seus adversários. Mephisto representa o lado mais sombrio do poder: aquele que não obriga, apenas oferece, e espera pacientemente pelo preço.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Mephisto_(Marvel_Comics)"
+    },
+    {
+      "rank": 10,
+      "slug": "lex-luthor",
+      "title": "Lex Luthor",
+      "image": "lex-luthor.png",
+      "tags": [
+        "Gênio do mal",
+        "CEO da LexCorp",
+        "DC"
+      ],
+      "badge": "Nível Intelectual 12",
+      "text": "Lex Luthor é a prova de que o maior inimigo do Superman não precisa de capa nem superpoderes. Sua arma é o intelecto, frio, calculista, impiedoso. Ele não vê Kal-El como um herói, mas como uma ameaça à humanidade, um deus que jamais deveria ter descido à Terra. E é aí que mora seu perigo: Lex acredita estar certo. Dono de uma mente genial e ambição sem limites, ele manipula, corrompe e constrói impérios com as próprias mãos. O que admiro, e \"temo\", nele é essa convicção gelada, esse olhar que nunca pisca. Lex Luthor representa o poder humano levado ao extremo: sem limites, sem ética, sem medo. Ele não quer destruir o Superman apenas por ódio, mas por ideologia. No fundo, ele não aceita um mundo onde não seja o homem mais poderoso que existe.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Lex_Luthor"
+    },
+    {
+      "rank": 11,
+      "slug": "charada",
+      "title": "Charada",
+      "image": "charada.jpg",
+      "tags": [
+        "Edward Nygma",
+        "Mestre dos enigmas",
+        "DC"
+      ],
+      "badge": null,
+      "text": "O Charada me fascina porque não precisa de força bruta para ser assustador, sua mente é uma arma letal. Edward Nygma é obcecado por provar sua superioridade intelectual, criando enigmas e armadilhas que desafiam até as mentes mais brilhantes. Cada crime é um jogo psicológico, uma dança entre lógica e loucura, onde ele tenta sempre estar três passos à frente. E é isso que o torna perigoso: ele quer que você jogue o jogo dele, com regras distorcidas e finais fatais. Gosto do Charada porque representa uma ameaça diferente, silenciosa, enigmática e cruel. Ele não invade... ele te envolve. Um vilão que desafia o cérebro, e mostra que o intelecto, nas mãos erradas, pode ser tão destrutivo quanto qualquer superpoder.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/Riddler"
+    },
+    {
+      "rank": 12,
+      "slug": "general-zod",
+      "title": "General Zod",
+      "image": "general-zod.jpg",
+      "tags": [
+        "Kryptoniano",
+        "Poder igual ao do Superman",
+        "DC"
+      ],
+      "badge": "Nível Ameaça Máxima",
+      "text": "General Zod não é apenas um inimigo do Superman, ele é a fúria viva de um mundo destruído. Exilado, humilhado, mas jamais quebrado, carrega o orgulho de Krypton e a convicção de que nasceu para comandar. Seus poderes rivalizam com os de Kal-El: força descomunal, velocidade sobre-humana, voo, visão de calor e resistência quase absoluta. Mas o que o torna ainda mais perigoso é sua mente militar estratégica e autoridade natural. Zod não busca aceitação — ele exige submissão. Admiro Zod por representar um contraste brutal: honra sem compaixão, ordem sem liberdade. Um vilão imponente, movido por um código distorcido, que impõe temor e admiração.",
+      "moreUrl": "https://pt.wikipedia.org/wiki/General_Zod"
+    }
+  ]
+}

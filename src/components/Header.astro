@@ -1,0 +1,87 @@
+---
+import Icon from './Icon.astro';
+import { categories, categoryUrl } from '../lib/data';
+interface Props { current?: string }
+const { current } = Astro.props;
+const filmes = categories.filter((c) => c.group === 'Filmes');
+const personagens = categories.filter((c) => c.group === 'Personagens');
+const simples = categories.filter((c) => c.group === 'Séries e animações');
+const emFilmes = filmes.some((c) => c.slug === current);
+const emPersonagens = personagens.some((c) => c.slug === current);
+---
+<header class="topo" id="topo">
+  <div class="wrap topo-linha">
+    <a href="/" class="marca" aria-label="Cinerick, página inicial">
+      <Icon name="marca" /><span>CIN<b>ERICK</b></span>
+    </a>
+    <button type="button" class="menu-toggle" aria-controls="menu" aria-expanded="false">
+      <span class="sr-only">Menu</span>
+      <Icon name="menu" class="abrir" /><Icon name="fechar" class="fechar" />
+    </button>
+    <nav aria-label="Principal" style="display: contents">
+      <ul class="menu" id="menu">
+        <li>
+          <details>
+            <summary class:list={{ ativo: emFilmes }}>Filmes</summary>
+            <ul class="submenu">
+              {filmes.map((c) => (
+                <li><a href={categoryUrl(c)} aria-current={c.slug === current ? 'page' : undefined}>{c.name} <span>{c.items.length}</span></a></li>
+              ))}
+            </ul>
+          </details>
+        </li>
+        {simples.map((c) => (
+          <li><a class="menu-link" href={categoryUrl(c)} aria-current={c.slug === current ? 'page' : undefined}>{c.name}</a></li>
+        ))}
+        <li>
+          <details>
+            <summary class:list={{ ativo: emPersonagens }}>Personagens</summary>
+            <ul class="submenu">
+              {personagens.map((c) => (
+                <li><a href={categoryUrl(c)} aria-current={c.slug === current ? 'page' : undefined}>{c.name} <span>{c.items.length}</span></a></li>
+              ))}
+            </ul>
+          </details>
+        </li>
+        <li><a class="menu-link menu-portfolio" href="https://ericksilva.site/" target="_blank" rel="noopener">Portfólio</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const topo = document.getElementById('topo')!;
+  const toggle = topo.querySelector<HTMLButtonElement>('.menu-toggle')!;
+  const detalhes = [...topo.querySelectorAll('details')];
+  const fecharTudo = () => {
+    detalhes.forEach((d) => (d.open = false));
+    topo.classList.remove('aberto');
+    toggle.setAttribute('aria-expanded', 'false');
+    document.documentElement.style.overflow = '';
+  };
+  toggle.addEventListener('click', () => {
+    const aberto = topo.classList.toggle('aberto');
+    toggle.setAttribute('aria-expanded', String(aberto));
+    document.documentElement.style.overflow = aberto ? 'hidden' : '';
+  });
+  detalhes.forEach((d) =>
+    d.addEventListener('toggle', () => {
+      if (d.open && !topo.classList.contains('aberto')) detalhes.forEach((o) => o !== d && (o.open = false));
+    }),
+  );
+  document.addEventListener('click', (e) => {
+    if (!topo.contains(e.target as Node)) fecharTudo();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    const aberto = detalhes.find((d) => d.open);
+    if (aberto) {
+      aberto.open = false;
+      aberto.querySelector('summary')?.focus();
+    } else if (topo.classList.contains('aberto')) {
+      fecharTudo();
+      toggle.focus();
+    }
+  });
+  matchMedia('(min-width: 1001px)').addEventListener('change', fecharTudo);
+</script>

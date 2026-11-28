@@ -1,0 +1,272 @@
+---
+/**
+ * A contagem regressiva em slides.
+ * Ordem: abertura → último colocado → ... → 2º → suspense → nº 1 → fim.
+ * Nada antecipa as próximas posições: só o slide atual fica visível.
+ */
+import { getImage } from 'astro:assets';
+import Icon from './Icon.astro';
+import { countdown, categoryUrl, img, nextCategory, unitLabel, youtubeId, type Category, type Item } from '../lib/data';
+
+interface Props { cat: Category; headingLevel?: 'h1' | 'h2' }
+const { cat } = Astro.props;
+const itens = countdown(cat);
+const total = cat.items.length;
+const proxima = nextCategory(cat);
+
+async function fonte(file: string) {
+  const out = await getImage({ src: img(file), widths: [640, 1024, 1440, 1920], format: 'webp' });
+  return { src: out.src, srcset: out.srcSet.attribute };
+}
+
+const capa = await fonte(cat.introImage);
+const slidesItens = await Promise.all(itens.map(async (item) => ({ item, ...(await fonte(item.image)) })));
+
+const faltam = (rank: number) => (rank - 1 === 1 ? 'Falta <b>1</b> para o nº 1' : `Faltam <b>${rank - 1}</b> para o nº 1`);
+const ordinal = (rank: number) => `${rank}º lugar`;
+
+function chipsDe(item: Item) {
+  if (cat.kind === 'obra') {
+    return [
+      item.year && { icon: 'calendario', text: String(item.year) },
+      item.duration && { icon: 'relogio', text: item.duration },
+      item.genres?.length && { icon: 'filme', text: item.genres.join(' / ') },
+      item.rating && { cls: 'classificacao', text: item.rating, label: 'Classificação indicativa' },
+    ].filter(Boolean) as { icon?: string; text: string; cls?: string; label?: string }[];
+  }
+  return [
+    ...(item.tags ?? []).map((t) => ({ icon: 'raio', text: t })),
+    ...(item.badge ? [{ icon: 'estrela', text: item.badge, cls: 'destaque' }] : []),
+  ] as { icon?: string; text: string; cls?: string; label?: string }[];
+}
+---
+<section
+  class="sessao"
+  id="contagem"
+  data-sessao
+  aria-roledescription="carrossel"
+  aria-label={`Contagem regressiva: ${cat.name}`}
+>
+  <!-- Abertura -->
+  <article class="slide slide--intro ativo" id="inicio" data-status={`<b>${total}</b> posições até o topo`} aria-roledescription="slide" aria-label="Abertura">
+    <div class="slide-fundo">
+      <img src={capa.src} srcset={capa.srcset} sizes="100vw" alt="" fetchpriority="high" decoding="async" />
+    </div>
+    <div class="slide-moldura" aria-hidden="true"></div>
+    <div class="slide-conteudo">
+      <div class="painel">
+        <p class="slide-rotulo">{cat.group}, {unitLabel(cat, total)}</p>
+        <h1 class="slide-titulo">{cat.headline}</h1>
+        <ul class="chips" aria-label="Sobre o autor">
+          <li><Icon name="pin" />São Paulo</li>
+          <li><Icon name="instagram" />elarssen.design</li>
+          <li><Icon name="codigo" />Desenvolvedor Full-Stack</li>
+        </ul>
+        <div class="slide-texto"><p>{cat.intro}</p></div>
+        <div class="slide-acoes">
+          <button type="button" class="botao" data-avancar>Começar a contagem <Icon name="seta-dir" /></button>
+          <a class="botao botao--vidro" href="https://ericksilva.site/" target="_blank" rel="noopener">Sobre mim</a>
+        </div>
+        <p class="slide-dica">Use as setas do teclado ou deslize para avançar.</p>
+      </div>
+    </div>
+  </article>
+
+  {slidesItens.map(({ item, src, srcset }) => {
+    const primeiro = item.rank === 1;
+    const yt = youtubeId(item.trailer);
+    return (
+      <>
+        {primeiro && total > 1 && (
+          <article class="slide slide--suspense" id="revelacao" data-status="Chegou a hora" aria-roledescription="slide" aria-label="Antes do primeiro lugar">
+            <div class="suspense">
+              <p class="suspense-numero" aria-hidden="true">1</p>
+              <h2>O primeiro lugar</h2>
+              <p>Depois de {total - 1} posições, só falta o meu favorito. Pronto para descobrir?</p>
+              <button type="button" class="botao" data-avancar>Revelar o nº 1 <Icon name="seta-dir" /></button>
+            </div>
+          </article>
+        )}
+        <article
+          class:list={['slide', 'slide--item', { 'slide--primeiro': primeiro }]}
+          id={`posicao-${item.rank}`}
+          data-status={primeiro ? '<b>Nº 1</b> revelado' : faltam(item.rank)}
+          aria-roledescription="slide"
+          aria-label={ordinal(item.rank)}
+        >
+          <div class="slide-fundo">
+            <img data-src={src} data-srcset={srcset} sizes="100vw" alt={`Imagem de ${item.title}`} decoding="async" />
+          </div>
+          <div class="slide-moldura" aria-hidden="true"></div>
+          <div class="slide-conteudo">
+            <div class="painel">
+              <p class="slide-rotulo">{primeiro ? 'O meu favorito' : `${ordinal(item.rank)} de ${total}`}</p>
+              <p class="slide-posicao" aria-hidden="true">#{item.rank}</p>
+              <h2 class="slide-titulo">{item.title}</h2>
+              <ul class="chips" aria-label="Ficha">
+                {chipsDe(item).map((c) => (
+                  <li class={c.cls} title={c.label}>{c.icon && <Icon name={c.icon as any} />}{c.text}</li>
+                ))}
+              </ul>
+              <div class="slide-texto" tabindex="0" aria-label={`Por que ${item.title} está aqui`}><p>{item.text}</p></div>
+              {(item.trailer || item.moreUrl) && (
+                <div class="slide-acoes">
+                  {yt ? (
+                    <button type="button" class="botao" data-trailer={yt} data-titulo={item.title}><Icon name="play" /> Trailer</button>
+                  ) : item.trailer ? (
+                    <a class="botao" href={item.trailer} target="_blank" rel="noopener"><Icon name="play" /> Trailer</a>
+                  ) : null}
+                  {item.moreUrl && (
+                    <a class="botao botao--vidro" href={item.moreUrl} target="_blank" rel="noopener">Saiba mais <Icon name="externo" /></a>
+                  )}
+                </div>
+              )}
+            </div>
+          </div>
+        </article>
+      </>
+    );
+  })}
+
+  <!-- Fim -->
+  <article class="slide slide--fim slide--suspense" id="fim" data-status="Fim da contagem" aria-roledescription="slide" aria-label="Fim da contagem">
+    <div class="suspense">
+      <p class="slide-rotulo">Fim da contagem</p>
+      <h2>Essa foi a minha lista de {cat.name.toLowerCase()}</h2>
+      <p>Concorda com a ordem? Ainda tem outras salas esperando por você.</p>
+      <div class="slide-acoes" style="justify-content: center">
+        <a class="botao" href={categoryUrl(proxima)}>Próxima sala: {proxima.name} <Icon name="seta-dir" /></a>
+        <button type="button" class="botao botao--vidro" data-recomecar><Icon name="recomecar" /> Ver de novo</button>
+      </div>
+    </div>
+  </article>
+
+  <div class="hud">
+    <div class="wrap hud-linha">
+      <div class="hud-info">
+        <p class="hud-status" data-hud-status aria-live="polite"><b>{total}</b> posições até o topo</p>
+        <div class="hud-barra" aria-hidden="true"><span data-hud-barra></span></div>
+      </div>
+      <div class="hud-botoes">
+        <button type="button" class="seta" data-voltar aria-label="Slide anterior" disabled><Icon name="seta-esq" /></button>
+        <button type="button" class="seta" data-avancar aria-label="Próximo slide"><Icon name="seta-dir" /></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<dialog class="trailer" data-trailer-dialog aria-label="Trailer">
+  <button type="button" class="seta trailer-fechar" data-fechar aria-label="Fechar trailer"><Icon name="fechar" /></button>
+  <div class="trailer-tela"></div>
+</dialog>
+
+<script>
+  const sessao = document.querySelector<HTMLElement>('[data-sessao]');
+  if (sessao) {
+    const slides = [...sessao.querySelectorAll<HTMLElement>(':scope > .slide')];
+    const status = sessao.querySelector<HTMLElement>('[data-hud-status]')!;
+    const barra = sessao.querySelector<HTMLElement>('[data-hud-barra]')!;
+    const voltar = sessao.querySelector<HTMLButtonElement>('.hud [data-voltar]')!;
+    const avancarHud = sessao.querySelector<HTMLButtonElement>('.hud [data-avancar]')!;
+    let atual = 0;
+
+    // Carrega a imagem só do slide atual e dos vizinhos
+    const carregar = (i: number) => {
+      const im = slides[i]?.querySelector<HTMLImageElement>('img[data-src]');
+      if (!im) return;
+      im.srcset = im.dataset.srcset!;
+      im.src = im.dataset.src!;
+      im.removeAttribute('data-src');
+    };
+
+    const fluxo = matchMedia('(max-aspect-ratio: 5/4), (max-width: 760px), (max-height: 540px)');
+    const ir = (i: number, { historico = true } = {}) => {
+      i = Math.max(0, Math.min(slides.length - 1, i));
+      slides.forEach((s, n) => {
+        const ativo = n === i;
+        s.classList.toggle('ativo', ativo);
+        s.inert = !ativo;
+        s.setAttribute('aria-hidden', String(!ativo));
+      });
+      atual = i;
+      [i, i + 1, i - 1].forEach(carregar);
+      status.innerHTML = slides[i].dataset.status ?? '';
+      barra.style.setProperty('--p', String(i / (slides.length - 1)));
+      voltar.disabled = i === 0;
+      avancarHud.disabled = i === slides.length - 1;
+      const texto = slides[i].querySelector<HTMLElement>('.slide-texto');
+      if (texto) texto.scrollTop = 0;
+      if (historico) {
+        const hash = i === 0 ? location.pathname : `#${slides[i].id}`;
+        history.replaceState(null, '', hash);
+      }
+      // No modo fluxo (celular), volta para o topo do slide se o usuário rolou
+      if (fluxo.matches && sessao.getBoundingClientRect().top < 0) {
+        sessao.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      }
+    };
+
+    // Estado inicial: respeita o endereço (ex.: /marvel#posicao-3)
+    const doEndereco = () => {
+      const alvo = location.hash ? slides.findIndex((s) => `#${s.id}` === location.hash) : 0;
+      ir(alvo > 0 ? alvo : 0, { historico: false });
+    };
+    doEndereco();
+    addEventListener('hashchange', doEndereco);
+
+    sessao.addEventListener('click', (e) => {
+      const t = e.target as HTMLElement;
+      if (t.closest('[data-avancar]')) ir(atual + 1);
+      else if (t.closest('[data-voltar]')) ir(atual - 1);
+      else if (t.closest('[data-recomecar]')) ir(0);
+    });
+
+    // Teclado: setas funcionam quando a contagem está visível
+    let visivel = true;
+    new IntersectionObserver(([e]) => (visivel = e.isIntersecting), { rootMargin: '-30% 0px -30% 0px' }).observe(sessao);
+    document.addEventListener('keydown', (e) => {
+      if (!visivel || document.querySelector('dialog[open]')) return;
+      const t = e.target as HTMLElement;
+      if (t.matches('input, textarea, select, summary') || t.closest('.menu')) return;
+      if (e.key === 'ArrowRight') { e.preventDefault(); ir(atual + 1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); ir(atual - 1); }
+    });
+
+    // Deslizar no celular
+    let x0 = 0, y0 = 0, toque = false;
+    sessao.addEventListener('pointerdown', (e) => {
+      if (e.pointerType === 'mouse') return;
+      toque = true; x0 = e.clientX; y0 = e.clientY;
+    });
+    sessao.addEventListener('pointerup', (e) => {
+      if (!toque) return;
+      toque = false;
+      const dx = e.clientX - x0, dy = e.clientY - y0;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.3) ir(atual + (dx < 0 ? 1 : -1));
+    });
+    sessao.addEventListener('pointercancel', () => (toque = false));
+  }
+
+  // Trailer em janela
+  const dialog = document.querySelector<HTMLDialogElement>('[data-trailer-dialog]');
+  if (dialog) {
+    const tela = dialog.querySelector('.trailer-tela')!;
+    let origem: HTMLElement | null = null;
+    document.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-trailer]');
+      if (!b) return;
+      origem = b;
+      const iframe = document.createElement('iframe');
+      iframe.src = `https://www.youtube-nocookie.com/embed/${b.dataset.trailer}?autoplay=1&rel=0`;
+      iframe.title = `Trailer de ${b.dataset.titulo}`;
+      iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      iframe.allowFullscreen = true;
+      tela.replaceChildren(iframe);
+      dialog.setAttribute('aria-label', iframe.title);
+      dialog.showModal();
+    });
+    dialog.querySelector('[data-fechar]')!.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
+    dialog.addEventListener('close', () => { tela.replaceChildren(); origem?.focus(); });
+  }
+</script>

@@ -1,0 +1,30 @@
+---
+import { Image } from 'astro:assets';
+import { categories, categoryUrl, groups, img, unitLabel } from '../lib/data';
+interface Props { current?: string }
+const { current } = Astro.props;
+---
+<section class="secao" id="salas" aria-labelledby="t-salas">
+  <div class="wrap">
+    <div class="secao-cabeca">
+      <h2 id="t-salas">Escolha a próxima sala</h2>
+      <p>Cada sala é uma contagem diferente, do último colocado até o meu favorito. O primeiro lugar só aparece no final.</p>
+    </div>
+    {groups.map((g) => (
+      <div class="salas-grupo">
+        <h3>{g}</h3>
+        <ul class="salas-lista">
+          {categories.filter((c) => c.group === g).map((c) => (
+            <li>
+              <a class:list={['sala', { 'sala--atual': c.slug === current }]} href={c.slug === current ? '#contagem' : categoryUrl(c)} aria-current={c.slug === current ? 'page' : undefined}>
+                <Image src={img(c.cover)} alt="" widths={[400, 640, 900]} sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 24vw" loading="lazy" />
+                <span class="sala-nome">{c.name}</span>
+                <span class="sala-dados">{c.slug === current ? 'Você está aqui' : unitLabel(c, c.items.length)}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </div>
+</section>
