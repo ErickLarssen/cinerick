@@ -1,15 +1,25 @@
-# 🎬 CinErick
+# 🎬 Cinerick
 
-Bem-vindo ao **CinErick**, um site desenvolvido para reunir e exibir os **filmes, séries, animações e personagens favoritos** do criador, em um formato interativo e organizado por **categorias e preferências pessoais**.  
+Bem-vindo ao **Cinerick**, um site desenvolvido para reunir e exibir os **filmes, séries, animações e personagens favoritos** do criador, em um formato interativo e organizado por **categorias e preferências pessoais**.  
 Aqui, o cinema, a nostalgia se encontram em um só lugar!
 
-🎥 [Acesse o site aqui!](https://cinerick.online)
+🎥 [Acesse o site aqui!](https://cinerickonline.netlify.app/)
+
+---
+
+## 🤝 Projetos Irmãos
+
+O **Cinerick** faz parte de uma família de sites pessoais com rankings dos meus favoritos:
+
+- 🚗 [**Garagerick**](https://garagerick.vercel.app/) — meus carros e motos favoritos
+- 🍳 [**Cozinherick**](https://cozinherick.vercel.app/) — meus pratos favoritos
+- 💼 [**Portfólio**](https://ericksilva.site/) — ericksilva.site
 
 ---
 
 ## 🌟 Sobre o Projeto
 
-O **CinErick** nasceu da ideia de compartilhar uma **visão pessoal e apaixonada** sobre o mundo do entretenimento.  
+O **Cinerick** nasceu da ideia de compartilhar uma **visão pessoal e apaixonada** sobre o mundo do entretenimento.  
 Cada página apresenta um tema específico, desde **super-heróis**, **vilões**, **animações**, até **filmes nostálgicos** e **lançamentos recentes**, tudo exibido em uma interface leve, visualmente agradável e fácil de navegar.
 
 Além de um simples catálogo, o site também funciona como um **ranking pessoal**, mostrando os títulos em **ordem de preferência**, criando assim uma experiência única e personalizada.
@@ -51,7 +61,7 @@ As principais tecnologias utilizadas são:
 
 ## 🎨 Tema e Estilo
 
-O **CinErick** combina **design moderno** com uma **atmosfera cinematográfica**.  
+O **Cinerick** combina **design moderno** com uma **atmosfera cinematográfica**.  
 A paleta de cores e o layout foram pensados para destacar as imagens e facilitar a navegação entre as categorias, proporcionando uma **experiência imersiva** para o usuário.
 
 Cada página é única, mas mantém uma identidade visual coerente, reforçando a ideia de um verdadeiro **universo de filmes**.
@@ -102,7 +112,7 @@ cinerick/
 
 ## 📸 Prévia Visual
 
-> ![Prévia do site CineRick](./images/cinerick.png)
+> ![Prévia do site Cinerick](./images/cinerick.png)
 
 ---
 
@@ -122,7 +132,7 @@ cinerick/
 📍 Diadema - SP, Brasil  
 
 📸 [Instagram](https://instagram.com/elarssendesign)  
-💼 [Portfólio Profissional](https://ericksilva.dev/)
+💼 [Portfólio Profissional](https://ericksilva.site/)
 
 ---
 
@@ -134,4 +144,4 @@ Você pode explorá-lo, estudá-lo e se inspirar, mas lembre-se de dar os devido
 ---
 
 > _"O cinema é uma arte que nos faz sentir mil vidas em uma só."_ 🎞️  
-> — CinErick
+> — Cinerick

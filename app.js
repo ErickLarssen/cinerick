@@ -11,7 +11,7 @@ $(document).ready(() => {
         Swal.fire({
             title: 'Sobre Mim',
             html: `<p>Sou Erick, designer gráfico e desenvolvedor front-end apaixonado por cinema e criatividade. Confira meu portfólio para conhecer meus projetos!</p>` +
-                `<a href='https://elarssen.myportfolio.com/' target='_blank' class='swal2-confirm swal2-styled' style="
+                `<a href='https://ericksilva.site/' target='_blank' class='swal2-confirm swal2-styled' style="
                     margin-top:15px;
                     display:inline-block;
                     padding:10px 28px;
